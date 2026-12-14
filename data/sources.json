@@ -1,0 +1,65 @@
+[
+  {
+    "name": "《增删卜易》",
+    "use": "六爻卦例、断法与应期",
+    "license": "公版古籍",
+    "url": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "note": "案例为摘要整理，不逐字复制原文。"
+  },
+  {
+    "name": "《梅花易数》",
+    "use": "梅花易数案例与取象方法",
+    "license": "公版古籍",
+    "url": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "note": "观梅占等案例为摘要整理。"
+  },
+  {
+    "name": "The Ask Yi I Ching",
+    "use": "英文卦辞、爻辞",
+    "license": "CC BY 4.0",
+    "url": "https://askyi.app",
+    "note": "英文译文，署名：The Ask Yi I Ching, translated by manpo (askyi.app), CC BY 4.0."
+  },
+  {
+    "name": "倪海厦《天纪》公开课程笔记",
+    "use": "方法论：辨象、验证、主次、个体差异",
+    "license": "第三方整理，许可未明确",
+    "url": "https://github.com/JuneYaooo/nihaisha-nishi-tcm/blob/main/references/tianji.md",
+    "note": "只提炼方法原则，不复制课程原文；引用前请自行核对原始权利。"
+  },
+  {
+    "name": "qrcode-generator",
+    "use": "离线二维码生成",
+    "license": "MIT",
+    "url": "https://github.com/kazuhikoarase/qrcode-generator",
+    "note": "二维码库，MIT 许可。"
+  },
+  {
+    "name": "woniu336/liuyao",
+    "use": "《增删卜易》100 条卦例（已全部内置）",
+    "license": "作者公开声明 CC BY-NC-SA 4.0（博客页脚）",
+    "url": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "note": "作者博客 https://woniu336.github.io/p/546/ 声明 CC BY-NC-SA 4.0。项目已按该许可全部内置 100 条并逐条标注来源；商业使用请联系作者。"
+  },
+  {
+    "name": "qimister-code/liuyao-quanjie",
+    "use": "六爻排盘引擎、64 卦/384 爻知识内容",
+    "license": "代码 MIT；内容 CC BY-NC-SA 4.0",
+    "url": "https://github.com/qimister-code/liuyao-quanjie",
+    "note": "内容为非商业共享许可，商用需联系作者；本项目未复制其内容。"
+  },
+  {
+    "name": "eamanc-lab/fortune-telling-skills",
+    "use": "六爻、梅花易数 Agent Skill 参考",
+    "license": "需核对仓库许可",
+    "url": "https://github.com/eamanc-lab/fortune-telling-skills",
+    "note": "有 liuyao-yijing、meihua-yishu 目录，未确认是否含独立案例数据。"
+  },
+  {
+    "name": "Zenodo I Ching hexagram dataset",
+    "use": "64 卦/384 爻数据集参考",
+    "license": "需核对 Zenodo 记录",
+    "url": "https://zenodo.org/records/23971953",
+    "note": "偏经文数据，不是六爻案例库。"
+  }
+]
