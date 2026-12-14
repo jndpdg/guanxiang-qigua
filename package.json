@@ -1,0 +1,34 @@
+{
+  "name": "@local/qigua",
+  "version": "5.19.0",
+  "private": true,
+  "type": "module",
+  "description": "An offline-first I Ching workspace: six casting modes, 64-hexagram library, plain-language readings, timing, six-line chart, records, share cards, themes and local-only data.",
+  "license": "GPL-3.0-or-later",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "vendor/qrcode.js",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
