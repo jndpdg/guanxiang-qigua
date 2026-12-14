@@ -1,0 +1,2735 @@
+[
+  {
+    "id": "zengshan-gan-zhi-guai",
+    "title": "久病逢冲：乾之夬",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "health",
+    "hexagram": "乾",
+    "changed": "夬",
+    "question": "占病，久病，问吉凶。",
+    "analysis": "久病逢六冲，父爻持世，虽化退神，不是病退，而是精气渐消；又防丑月冲未土。",
+    "outcome": "卒于丑月。",
+    "lesson": "久病见六冲、用神休囚化退，不能把“退”当成好转；要先分清病退还是命脉退。",
+    "tags": [
+      "久病",
+      "六冲",
+      "化退",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-lin-zhi-tai",
+    "title": "妻病服药：临之泰",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "health",
+    "hexagram": "临",
+    "changed": "泰",
+    "question": "妻病，服此药能愈否？",
+    "analysis": "兄动临月建而化旬空，看似有救，实则药力不继；用神与病爻的关系比单看进退更重要。",
+    "outcome": "妻死于甲辰日。",
+    "lesson": "占病先看用神有气无气，再看医药、子孙；不能只看“化进神”就断吉。",
+    "tags": [
+      "妻病",
+      "服药",
+      "化进",
+      "旬空"
+    ]
+  },
+  {
+    "id": "zengshan-shike-tun",
+    "title": "开金银铺：噬嗑变屯",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "wealth",
+    "hexagram": "噬嗑",
+    "changed": "屯",
+    "question": "占开金银器皿铺，问生意前景。",
+    "analysis": "财爻持世化进神，主久远丰隆；择甲戌日开张，果大发。",
+    "outcome": "开市后累年丰盛。",
+    "lesson": "求财看财爻持世、化进、得日月生扶；开业应期可结合进神与值日。",
+    "tags": [
+      "求财",
+      "开业",
+      "财爻持世",
+      "化进"
+    ]
+  },
+  {
+    "id": "zengshan-lv-zhi-pi",
+    "title": "六冲变六合：旅之否",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "love",
+    "hexagram": "旅",
+    "changed": "否",
+    "question": "占婚姻，先有阻隔，问还能不能成。",
+    "analysis": "六冲变六合，散而复聚，离而必合；不按用神衰旺，直接以“冲变合”断婚姻终成。",
+    "outcome": "次年三月仍复成婚。",
+    "lesson": "婚姻遇六冲变六合，主先难后成；但这是特殊卦象，不可套用到所有六冲。",
+    "tags": [
+      "婚姻",
+      "六冲变六合",
+      "先难后成"
+    ]
+  },
+  {
+    "id": "zengshan-li-zhi-kun",
+    "title": "两村争水：离之坤",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "legal",
+    "hexagram": "离",
+    "changed": "坤",
+    "question": "两村因争田水厮打，问官司成败。",
+    "analysis": "内卦亥卯未木局为我村，外卦巳酉丑金局为外村，金来克木；但衰金不克旺木，又六冲变六冲，有人解散。",
+    "outcome": "后果劝散，未成官司。",
+    "lesson": "群体纠纷可弃世应而看内外卦合局；六冲变六冲，主解散、不成讼。",
+    "tags": [
+      "官司",
+      "三合局",
+      "六冲",
+      "内外卦"
+    ]
+  },
+  {
+    "id": "zengshan-cui-zhi-pi",
+    "title": "父近病：萃之否",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "health",
+    "hexagram": "萃",
+    "changed": "否",
+    "question": "父亲近病，问何时愈。",
+    "analysis": "未土父动化进神，戌值旬空；近病逢空即愈，许次日甲戌出空即愈。",
+    "outcome": "甲戌日出空即愈。",
+    "lesson": "近病逢空不是坏事，出空、填实之日往往是转愈之期；远病则另论。",
+    "tags": [
+      "近病",
+      "旬空",
+      "出空",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-gen-zhi-guan",
+    "title": "承袭世职：艮之观",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "career",
+    "hexagram": "艮",
+    "changed": "观",
+    "question": "占功名，问能否承袭世职。",
+    "analysis": "官动生世，世动化进神，有官之象；但官逢月破、世遇旬空，需待实破、出空之年。",
+    "outcome": "巳年承袭长房世职。",
+    "lesson": "月破不是永远无用；动而破者，待实破之年月。用神旺衰与应期要分开看。",
+    "tags": [
+      "功名",
+      "月破",
+      "旬空",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-tun-zhi-jiji",
+    "title": "出行受阻：屯之既济",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "travel",
+    "hexagram": "屯",
+    "changed": "既济",
+    "question": "占出行，问何时能动身。",
+    "analysis": "世临寅木化进神，合当就行；因係月破，目下未必能动，出月方可。",
+    "outcome": "至亥月方行，次年八月归来，途中平安。",
+    "lesson": "出行看世爻动静与月破；破而逢合之月，往往是成行应期。",
+    "tags": [
+      "出行",
+      "月破",
+      "逢合",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-kun-zhi-kan",
+    "title": "求财得财：困之坎",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "wealth",
+    "hexagram": "困",
+    "changed": "坎",
+    "question": "占求财，问能否得财、何日得。",
+    "analysis": "世空元动，待元神逢值；甲辰旬占，亥日得财。",
+    "outcome": "亥日得财。",
+    "lesson": "求财世空，不是无财，而是自己未到位；待出空、元神值日。",
+    "tags": [
+      "求财",
+      "世空",
+      "元神",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-xun-zhi-qian",
+    "title": "代占长辈功名：巽之乾",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "career",
+    "hexagram": "巽",
+    "changed": "乾",
+    "question": "代卜长辈功名。",
+    "analysis": "巽木化乾金，回头克，为绝卦；不必问名，寿亦不久。",
+    "outcome": "午月削职，七月而终。",
+    "lesson": "代占先看用神是否取得到；卦变回头克，凶象明显时，不要被“功名”二字带偏。",
+    "tags": [
+      "代占",
+      "功名",
+      "回头克",
+      "凶卦"
+    ]
+  },
+  {
+    "id": "zengshan-li-zhi-kan",
+    "title": "母病：离之坎",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "health",
+    "hexagram": "离",
+    "changed": "坎",
+    "question": "占母病，问吉凶。",
+    "analysis": "午月火旺，离变坎回头克；夏火虽炎，冬来岂不绝。",
+    "outcome": "卒于九月丁亥日。",
+    "lesson": "占病要看季节旺衰的“过时则衰”，不能只看当下月令旺。",
+    "tags": [
+      "母病",
+      "回头克",
+      "时令",
+      "应期"
+    ]
+  },
+  {
+    "id": "meihua-guanmei",
+    "title": "观梅占：少女折花伤股",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "革",
+    "changed": "咸",
+    "question": "见二雀争枝坠地，占明日之事。",
+    "analysis": "泽火革之泽山咸，互见乾巽；兑为少女，巽为股，故断少女折花伤股。",
+    "outcome": "次日少女折花，园丁逐之，伤股。",
+    "lesson": "梅花易数重“象”：卦象、互卦、外应合看；应期看动静与卦数。",
+    "tags": [
+      "梅花",
+      "外应",
+      "少女",
+      "伤股"
+    ]
+  },
+  {
+    "id": "zengshan-dui-zhi-song",
+    "title": "占试中否：兑之讼",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "study",
+    "hexagram": "兑",
+    "changed": "讼",
+    "question": "占考试能否中。",
+    "analysis": "未父化进神，巳火官动而生世，吉兆显然；坐以待报。",
+    "outcome": "寅日揭榜，中第八名。",
+    "lesson": "考试看父母（文书）与官星（名次）是否有气、是否生世；化进神是加分项。",
+    "tags": [
+      "考试",
+      "父母",
+      "官星",
+      "化进"
+    ]
+  },
+  {
+    "id": "zengshan-jie-zhi-kun",
+    "title": "官府升迁：解之困",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "career",
+    "hexagram": "解",
+    "changed": "困",
+    "question": "衙役占官府能否升迁。",
+    "analysis": "官动化进神，秋来必迁；申金长生于巳。",
+    "outcome": "巳月升迁。",
+    "lesson": "升迁看官星化进、日月生扶；应期可取动而逢合之月。",
+    "tags": [
+      "升迁",
+      "官星",
+      "化进",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-guai-zhi-dazhuang",
+    "title": "占病遇良医：夬之大壮",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "health",
+    "hexagram": "夬",
+    "changed": "大壮",
+    "question": "占病，问能否遇到良医。",
+    "analysis": "子孙持世，辰日必遇良医；子孙化退，但占近事当令得用。",
+    "outcome": "次日用针而愈。",
+    "lesson": "占近病，子孙得令时化退不一定为凶；先看用神与当前时令。",
+    "tags": [
+      "近病",
+      "子孙",
+      "良医",
+      "化退"
+    ]
+  },
+  {
+    "id": "zengshan-sui-zhi-pi",
+    "title": "妻母病：随之否",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "health",
+    "hexagram": "随",
+    "changed": "否",
+    "question": "占妻母病。",
+    "analysis": "子水父爻化未土回头克，上爻未土又化进神克父；防戌日。",
+    "outcome": "卒于甲戌日。",
+    "lesson": "占长辈病，父母爻受回头克、又逢化进克，凶象叠加；应期看忌神出空之日。",
+    "tags": [
+      "长辈病",
+      "回头克",
+      "化进",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-kun-bian-jie",
+    "title": "占流年：困变解",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "general",
+    "hexagram": "困",
+    "changed": "解",
+    "question": "占一年流年吉凶。",
+    "analysis": "世爻寅木旬空，酉金忌神动于五位；出空必遭伤，未月入墓。",
+    "outcome": "卒于六月。",
+    "lesson": "流年占不能只看世爻空；忌神动而世空，出空之期反是凶期。",
+    "tags": [
+      "流年",
+      "旬空",
+      "忌神",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-xiaoxu",
+    "title": "求财：小畜",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "wealth",
+    "hexagram": "小畜",
+    "changed": "",
+    "question": "占求财，问何日到手。",
+    "analysis": "应临月建之财以克世，许之必得；次日辛丑冲动未财必得，却得财于辰土出空之日。",
+    "outcome": "辰土出空之日得财。",
+    "lesson": "求财看财爻与世爻关系；应期不一定按最明显的冲动日，出空、填实同样关键。",
+    "tags": [
+      "求财",
+      "财爻",
+      "旬空",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-yu-zhi-guimei",
+    "title": "占脱厄：豫之归妹",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "career",
+    "hexagram": "豫",
+    "changed": "归妹",
+    "question": "占自身困厄何时能脱。",
+    "analysis": "子孙三现俱生世，巳火子孙回头生世，虽逢月破；合前二卦，断巳年脱厄。",
+    "outcome": "巳年脱厄。",
+    "lesson": "用神多现时，不能只看一爻；要结合前卦、月破实破之年综合取应期。",
+    "tags": [
+      "脱厄",
+      "子孙",
+      "用神多现",
+      "月破"
+    ]
+  },
+  {
+    "id": "zengshan-lv-zhi-dui",
+    "title": "占兄归期：履之兑",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "travel",
+    "hexagram": "履",
+    "changed": "兑",
+    "question": "占兄弟何时归来。",
+    "analysis": "兄动化退，已有归志；戌逢月破，在外未遂，六月可望，后至戌月方回。",
+    "outcome": "戌月方回。",
+    "lesson": "占行人，动而化退主有归意；月破待实破之月，不能急断。",
+    "tags": [
+      "行人",
+      "化退",
+      "月破",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-wuwang-dazhuang",
+    "title": "在任平安：无妄之大壮",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "career",
+    "hexagram": "无妄",
+    "changed": "大壮",
+    "question": "占在任是否平安、何时有变动。",
+    "analysis": "卦得伏吟，内外忧郁呻吟；虽日建生父母，任上必有事，欲归未能。",
+    "outcome": "辰年裁缺而归，午年又补四川。",
+    "lesson": "伏吟主停滞、反复、心里不宁；用神有生只保眼前，动象仍要等冲开之年月。",
+    "tags": [
+      "伏吟",
+      "在任",
+      "冲开",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-guan-zhi-kun",
+    "title": "升迁反复：观之坤",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "career",
+    "hexagram": "观",
+    "changed": "坤",
+    "question": "占官职升迁，问去向与变动。",
+    "analysis": "世临卯木，月建之官，又长生于亥日，世与官星同临旺地，许之即升；外卦反吟，去而复返。",
+    "outcome": "本月升山东，未及一载复任江西。",
+    "lesson": "反吟主去而复返、成而败、败而成；用神旺不等于一次定局。",
+    "tags": [
+      "反吟",
+      "升迁",
+      "去而复返"
+    ]
+  },
+  {
+    "id": "zengshan-xun-zhi-guan",
+    "title": "出行反吟：巽之观",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "travel",
+    "hexagram": "巽",
+    "changed": "观",
+    "question": "占出行，问途中是否顺利。",
+    "analysis": "反吟之象，行至中途亦反；用神旺相者终能到，但一事难成，反复不定。",
+    "outcome": "行至中途而返，后再行。",
+    "lesson": "出行遇反吟，先做好改期、折返的准备；不要只看用神旺就断一路顺风。",
+    "tags": [
+      "反吟",
+      "出行",
+      "折返"
+    ]
+  },
+  {
+    "id": "zengshan-qian-bian-kun",
+    "title": "反吟之象：乾变坤",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "general",
+    "hexagram": "乾",
+    "changed": "坤",
+    "question": "占事之成败，问过程是否反复。",
+    "analysis": "内外反吟，主成而败、败而成，得而失、失而得；用神旺相不变冲克者，事必成，但过程反复。",
+    "outcome": "事先成后变，几经反复方定。",
+    "lesson": "反吟不等于必败，核心看用神是否被冲克；反复是过程，不是结论。",
+    "tags": [
+      "反吟",
+      "反复",
+      "用神"
+    ]
+  },
+  {
+    "id": "zengshan-gou-caifu",
+    "title": "财伏不现：姤",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "wealth",
+    "hexagram": "姤",
+    "changed": "",
+    "question": "占求财，卦中不见财爻。",
+    "analysis": "财不上卦，取本宫首卦伏神；寅木妻财伏于亥水之下，飞生伏得长生，伏神有用，可作吉断。",
+    "outcome": "后得财。",
+    "lesson": "用神不上卦不等于无财；先看伏神、飞神生克，再谈成败。",
+    "tags": [
+      "用神不上卦",
+      "伏神",
+      "求财"
+    ]
+  },
+  {
+    "id": "zengshan-dun-zisun-fu",
+    "title": "伏神受制：遁",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "health",
+    "hexagram": "遁",
+    "changed": "",
+    "question": "占子孙之事，用神不上卦。",
+    "analysis": "子水子孙伏于辰土之下，辰土飞神克伏，伏神受制；有用亦难出。",
+    "outcome": "伏神难出，事多阻。",
+    "lesson": "伏神怕飞神克；飞克伏、伏休囚、又逢空破，才是真无用。",
+    "tags": [
+      "伏神",
+      "飞克伏",
+      "子孙"
+    ]
+  },
+  {
+    "id": "zengshan-bi-wenshu",
+    "title": "文书何日得：贲",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "study",
+    "hexagram": "贲",
+    "changed": "",
+    "question": "占候文书何日得领。",
+    "analysis": "午火父母为用神，空而伏于三爻丑土之下，压之难出；许甲午日出空必得。",
+    "outcome": "甲午日得文书。",
+    "lesson": "文书、合同看父母；空伏待出空，伏神被压则要等飞神空破。",
+    "tags": [
+      "文书",
+      "父母",
+      "旬空",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-tongren-bian-jie",
+    "title": "血崩之病：同人变解",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "health",
+    "hexagram": "同人",
+    "changed": "解",
+    "question": "占血崩，一年余，问吉凶。",
+    "analysis": "卯木父母临日建，上爻戌土生申金，金生亥水；丑土化进神塞亥水，父母爻无水生，又化退神，精血大败。",
+    "outcome": "卒于丑月。",
+    "lesson": "占病看用神来源是否被塞、被化退；化进神不一定吉，要看它生谁、克谁。",
+    "tags": [
+      "血崩",
+      "化进",
+      "化退",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-dayou-bian-kui",
+    "title": "父占子病：大有变睽",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "health",
+    "hexagram": "大有",
+    "changed": "睽",
+    "question": "父占子病，问吉凶。",
+    "analysis": "父临月建化退神，占子病而父母化退，不是病退，是精神命脉渐消。",
+    "outcome": "子死于次日。",
+    "lesson": "占他人病，用神是他人；父母化退不能当“病退”看，要先定用神。",
+    "tags": [
+      "代占",
+      "子病",
+      "化退",
+      "用神"
+    ]
+  },
+  {
+    "id": "zengshan-xiaoxu-caifu",
+    "title": "求财应期：小畜",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/SDZJ0627/chapter/1lctz69xc8fey",
+    "category": "wealth",
+    "hexagram": "小畜",
+    "changed": "",
+    "question": "占求财，问何日到手。",
+    "analysis": "应临月建之财以克世，许之必得；次日辛丑冲未财，却得财于辰土出空之日。",
+    "outcome": "辰土出空之日得财。",
+    "lesson": "求财应期不一定按最明显的冲动日；出空、填实同样关键。",
+    "tags": [
+      "求财",
+      "旬空",
+      "应期",
+      "财爻"
+    ]
+  },
+  {
+    "id": "meihua-mudan",
+    "title": "牡丹占：明日午时被马践",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "乾",
+    "changed": "姤",
+    "question": "观牡丹，问花之数。",
+    "analysis": "以年月日时起得乾之姤，乾为马，巽为木，金木相战；花虽盛，不能久。",
+    "outcome": "次日午时牡丹被马所践。",
+    "lesson": "梅花重“象”与“应”：卦象、物象、时位合看，不能只看吉凶二字。",
+    "tags": [
+      "梅花",
+      "牡丹",
+      "外应",
+      "应期"
+    ]
+  },
+  {
+    "id": "meihua-linmen",
+    "title": "邻夜扣门：借何物",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "姤",
+    "changed": "渐",
+    "question": "邻人夜扣门，问借何物。",
+    "analysis": "以扣门声数起卦，得姤之渐；乾金巽木，金克木，取斧类金木之器。",
+    "outcome": "所借为斧。",
+    "lesson": "声音、次数、方位都可起卦；取象要落到具体器物与人事。",
+    "tags": [
+      "梅花",
+      "声音起卦",
+      "外应",
+      "器物"
+    ]
+  },
+  {
+    "id": "meihua-shaonian",
+    "title": "少年有喜色：占喜",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "贲",
+    "changed": "",
+    "question": "见少年面带喜色，占其有何喜。",
+    "analysis": "观其色、取其象，得贲；贲为文饰、喜庆之象，色与卦相应。",
+    "outcome": "少年家有喜事。",
+    "lesson": "外应不是装饰：人的气色、动作、声音，都可以作为卦象的验证。",
+    "tags": [
+      "梅花",
+      "气色",
+      "外应",
+      "喜"
+    ]
+  },
+  {
+    "id": "meihua-niuming",
+    "title": "牛哀鸣：占牛",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "大有",
+    "changed": "睽",
+    "question": "闻牛哀鸣，占其吉凶。",
+    "analysis": "以牛鸣起卦，得大有之睽；离为牛，睽为分离，象与声相应。",
+    "outcome": "牛不久被杀。",
+    "lesson": "动物、声音、方位都是外应；象与事相合时，判断才敢落地。",
+    "tags": [
+      "梅花",
+      "动物",
+      "外应",
+      "凶"
+    ]
+  },
+  {
+    "id": "meihua-jiming",
+    "title": "鸡悲鸣：占鸡",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "明夷",
+    "changed": "复",
+    "question": "闻鸡悲鸣，占其吉凶。",
+    "analysis": "以鸡鸣起卦，得明夷之复；明夷为伤，复为返，象示伤而后返。",
+    "outcome": "鸡后被烹。",
+    "lesson": "同一声音，落在不同物上取象不同；先定“所占何物”，再取卦。",
+    "tags": [
+      "梅花",
+      "动物",
+      "外应",
+      "凶"
+    ]
+  },
+  {
+    "id": "meihua-kuzhi",
+    "title": "枯枝坠地：占应",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "渐",
+    "changed": "",
+    "question": "见枯枝坠地，占近日之事。",
+    "analysis": "枯枝坠地为“落”象，得渐；渐为渐进，事不在急，而在次第。",
+    "outcome": "近日有渐进之变。",
+    "lesson": "外应不必宏大；一个“坠”字、一个方位，就能提示事情的节奏。",
+    "tags": [
+      "梅花",
+      "外应",
+      "象",
+      "渐进"
+    ]
+  },
+  {
+    "id": "meihua-laoren",
+    "title": "老人有忧色：占忧",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "乾",
+    "changed": "",
+    "question": "见老人面有忧色，占其忧从何来。",
+    "analysis": "乾为老父、为头、为官；老人忧色应乾，事多在长辈、头部或公门。",
+    "outcome": "后应长辈/公门之忧。",
+    "lesson": "取象要分人物、部位、身份；同一卦，落在老人与少年身上不同。",
+    "tags": [
+      "梅花",
+      "气色",
+      "人物",
+      "外应"
+    ]
+  },
+  {
+    "id": "meihua-zhehua",
+    "title": "折花占：少女伤股",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "革",
+    "changed": "咸",
+    "question": "见少女折花，占其吉凶。",
+    "analysis": "兑为少女，巽为股；革为变，咸为感，象示少女因花受伤。",
+    "outcome": "少女折花伤股。",
+    "lesson": "梅花以象为主：人物、身体部位、动作，都可以从八卦取。",
+    "tags": [
+      "梅花",
+      "少女",
+      "身体",
+      "外应"
+    ]
+  },
+  {
+    "id": "meihua-yusheng",
+    "title": "听语声占：以声取象",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "",
+    "changed": "",
+    "question": "闻人语声，占其家事。",
+    "analysis": "以语声字数起卦，声急则应速，声缓则应迟；先定声从何方、属何人物。",
+    "outcome": "后应其家口舌/消息。",
+    "lesson": "声音、字数、方位都可起卦；先定“声从何来”，再取象。",
+    "tags": [
+      "梅花",
+      "声音起卦",
+      "外应"
+    ]
+  },
+  {
+    "id": "meihua-zhezhu",
+    "title": "折竹占：以折取象",
+    "source": "《梅花易数》",
+    "sourceUrl": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8",
+    "category": "general",
+    "hexagram": "",
+    "changed": "",
+    "question": "见竹折，占其应。",
+    "analysis": "竹折为“断”象，主中断、折损；看折在何处、何物应之。",
+    "outcome": "后应有折断/中止之事。",
+    "lesson": "外应取象要落到“断、落、动、静”等动作上，不要只背卦名。",
+    "tags": [
+      "梅花",
+      "外应",
+      "象",
+      "折损"
+    ]
+  },
+  {
+    "id": "zengshan-bi-xiangshi",
+    "title": "乡试：水地比",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "general",
+    "hexagram": "比",
+    "changed": "",
+    "question": "占乡试。",
+    "analysis": "官星持世，卯木旬空；子年占，许卯科，待填实。",
+    "outcome": "卯年登科。",
+    "lesson": "用神旬空，待填实之年；考试看官星与父母。",
+    "tags": [
+      "考试",
+      "旬空",
+      "填实"
+    ]
+  },
+  {
+    "id": "zengshan-heng-zhi-sheng",
+    "title": "自陈：恒之升",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "career",
+    "hexagram": "恒",
+    "changed": "升",
+    "question": "占自陈何如。",
+    "analysis": "酉金持世，破而且空，又动出午火相克；五六月防凶。",
+    "outcome": "五月被论。",
+    "lesson": "世爻破空又逢回头克，凶象叠加。",
+    "tags": [
+      "自陈",
+      "回头克",
+      "月破"
+    ]
+  },
+  {
+    "id": "zengshan-tun-zhi-zhen",
+    "title": "官事：屯之震",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "legal",
+    "hexagram": "屯",
+    "changed": "震",
+    "question": "占官事。",
+    "analysis": "申金父母为用，入墓又化回头克；午年防。",
+    "outcome": "午年终于狱。",
+    "lesson": "用神入墓、回头克，占官事需看父母与官鬼。",
+    "tags": [
+      "官事",
+      "入墓",
+      "回头克"
+    ]
+  },
+  {
+    "id": "zengshan-qian-zhi-mingyi",
+    "title": "迁居：谦之明夷",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "general",
+    "hexagram": "谦",
+    "changed": "明夷",
+    "question": "占迁居吉否。",
+    "analysis": "辰土父母动而克世，不宜迁；七月木被金伤，辰土克世。",
+    "outcome": "七月地震，房屋倒塌。",
+    "lesson": "占宅看父母；父母动克世，迁居不利。",
+    "tags": [
+      "迁居",
+      "父母",
+      "克世"
+    ]
+  },
+  {
+    "id": "zengshan-fu-zhi-qian",
+    "title": "年运：复之谦",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "general",
+    "hexagram": "复",
+    "changed": "谦",
+    "question": "占年运。",
+    "analysis": "世爻子水化墓又回头克，日月克世，午年岁破。",
+    "outcome": "午年卒。",
+    "lesson": "世爻休囚、化墓、回头克，年运重岁破。",
+    "tags": [
+      "年运",
+      "化墓",
+      "岁破"
+    ]
+  },
+  {
+    "id": "zengshan-cui-qi-bing",
+    "title": "妻病：萃卦",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "health",
+    "hexagram": "萃",
+    "changed": "",
+    "question": "占妻病。",
+    "analysis": "卯木财空，子孙子水独发克鬼；次日出空退灾。",
+    "outcome": "次日不药而愈。",
+    "lesson": "近病逢空可愈；子孙克鬼为解。",
+    "tags": [
+      "妻病",
+      "旬空",
+      "子孙"
+    ]
+  },
+  {
+    "id": "zengshan-xiaoxu-wenshu",
+    "title": "文书：小畜变蛊",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "study",
+    "hexagram": "小畜",
+    "changed": "蛊",
+    "question": "占文书。",
+    "analysis": "五爻朱雀父母动，干支相合；戊子日成文书。",
+    "outcome": "戊子日得文书。",
+    "lesson": "文书看父母，朱雀主文书，应期看合日。",
+    "tags": [
+      "文书",
+      "父母",
+      "朱雀"
+    ]
+  },
+  {
+    "id": "zengshan-weiji-cai",
+    "title": "求财：未济变睽",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "wealth",
+    "hexagram": "未济",
+    "changed": "睽",
+    "question": "占求财。",
+    "analysis": "兄爻持世化财，酉日得财。",
+    "outcome": "酉日得财。",
+    "lesson": "兄持世通常不利，化财仍有得财之机，需看应期。",
+    "tags": [
+      "求财",
+      "兄弟持世",
+      "化财"
+    ]
+  },
+  {
+    "id": "zengshan-gou-zibing",
+    "title": "子近病：姤之大过",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "health",
+    "hexagram": "姤",
+    "changed": "大过",
+    "question": "占子近病。",
+    "analysis": "用神亥水旬空，近病逢空即愈；丙子日愈。",
+    "outcome": "丙子日愈。",
+    "lesson": "近病逢空不作凶，出空/值日而愈；久病另论。",
+    "tags": [
+      "近病",
+      "旬空",
+      "应期"
+    ]
+  },
+  {
+    "id": "zengshan-jing-zhi-sheng",
+    "title": "候缺：井之升",
+    "source": "《增删卜易》",
+    "sourceUrl": "https://www.shidianguji.com/zh/book/XYXZSBY/chapter/1laba40qqjnka",
+    "category": "career",
+    "hexagram": "井",
+    "changed": "升",
+    "question": "占目下缺出，问可得否。",
+    "analysis": "申酉官空被克，戌动生官；秋天可出。",
+    "outcome": "秋天得缺。",
+    "lesson": "官空得生，待秋金旺月；空而被克不能急断。",
+    "tags": [
+      "功名",
+      "官星",
+      "旬空"
+    ]
+  },
+  {
+    "id": "woniu-1",
+    "title": "占父近病 · 乾之小畜",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "",
+    "changed": "小畜",
+    "question": "占父近病",
+    "analysis": "一人执此卦问余：近病逢冲即愈，此卦乃六冲，但余父病之甚重。尔看愈于何日?余曰：此卦辰土、未土、戌土三重父母爻，当择其旺者而用之。今辰土父母临月建，即取辰土为用神。目下病重者，乃因申日冲寅木而暗动，木动以克辰土。 彼问：卦中午火发动，寅木虽则暗动，反生午火而生土，卜书云：忌神与原神同动，则两生也。今只曰寅木克辰土，不曰午火生辰土，何也？余曰：午火虽动，但化出未土，午与未合，午火贪合不生辰土，所以此辰土单受寅木之克，不得午火之生，故此病体沉重。须待丑日冲去未土，而午火无合可贪，午火生土其灾退矣。果于丑日起床。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "动而化合称为“化绊”，属于三绊之一，绊也有真假之分。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-2",
+    "title": "占谒贵求财 · 兑之解",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "career",
+    "hexagram": "",
+    "changed": "解",
+    "question": "占谒贵求财",
+    "analysis": "寅日得见，财亦如心。彼曰：卯木妻财爻空而月破，又被金克，初爻巳火虽生世，亥日冲散又化旬空，何以为吉？余曰：神兆机于动，余从来不言散，正因巳火化空，所以目下不见，待甲寅日出空而相见。寅木之财以生官，官来生世。果于寅日早见，本日得财。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "变爻用神通过动爻为媒，间接作用世爻显示祸福，为卦显模式之一。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-3",
+    "title": "自占病 · 大过之鼎",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "大过",
+    "changed": "鼎",
+    "question": "自占病",
+    "analysis": "自占病，世爻亥水为用神。忌神未土动而克亥水，幸得元神酉金亦动，忌神未土反生元神酉金，土生金，金生水，接续相生，化凶而为吉。奈何亥水月冲日克，值月破而被克，虽有生扶，生之不起，如树之无根，寒谷不回春。果卒于癸卯日。应卯日者，冲去元神之日也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "有一种叫“特殊日月组合”的爻，它可以成为改变动兆的力量。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-4",
+    "title": "弟占兄，兄已获重罪，问母到官府申诉能救否？ · 复之震",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "legal",
+    "hexagram": "复",
+    "changed": "",
+    "question": "弟占兄，兄已获重罪，问母到官府申诉能救否？",
+    "analysis": "兄弟丑土爻为用神，日月克之，明现大罪难脱，幸得丑土兄弟爻化午火父母爻回头相生，断曰：速速行之。父母相生，神告显然，后蒙恩免死。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "动兆，往往是判断一事成败趋势的“指南针”。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-5",
+    "title": "已拟重罪 · 萃之同人",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "legal",
+    "hexagram": "萃",
+    "changed": "同人",
+    "question": "已拟重罪",
+    "analysis": "外卦未土父母，卯月克之，内卦亥卯未合成木局又相克制，月克日刑全无助。果至重刑。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "丑、未、辰、戌四土，彼此可以各自构成相刑，谓之四土相刑。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-6",
+    "title": "同此一案亦拟重罪 · 否之讼",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "legal",
+    "hexagram": "否",
+    "changed": "讼",
+    "question": "同此一案亦拟重罪",
+    "analysis": "申金兄爻为用神，巳火鬼动刑克申金，重罪定矣。幸喜辰日冲动戌土，父母暗动生申，克处逢生，若有父母可以救之。后因父年八十，援例告留免死。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "旬空的静爻遭遇日冲，谓之“冲空”，属于暗动的其中一种模式。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-7",
+    "title": "兄占弟重病，业已临危 · 既济之革",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "既济",
+    "changed": "革",
+    "question": "兄占弟重病，业已临危",
+    "analysis": "月建辰土虽克亥水，兄弟赖申日以生之，又得动爻相生，临危有救。果于本日酉时遇名医救活，至己亥日以全生。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "论应期，其实就是“找茬”，日、月、动、变之中皆可取材。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-8",
+    "title": "占求财 · 火天大有",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "wealth",
+    "hexagram": "大有",
+    "changed": "",
+    "question": "占求财",
+    "analysis": "寅木财爻为用，临月建旺相，财爻克世此财必得。但目下尚空，要到甲寅日出空可得。果于甲寅得之。古以逢空不空，非也，若在旬内还作空亡，待出旬不为空也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "用神旺相前提下，世爻受日冲，是“暗动”的一种模式。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-9",
+    "title": "占谒贵 · 蛊之蒙",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "career",
+    "hexagram": "蛊",
+    "changed": "蒙",
+    "question": "占谒贵",
+    "analysis": "世临月建之官，定得面见，但被午火回头克，须待子日冲去午火，方得拜谒。果得见于丙子日。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "有一种特殊时效卦，使临日月之爻，变身为卦中最强的决定性元素。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-10",
+    "title": "占官之升迁 · 艮之颐",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "career",
+    "hexagram": "",
+    "changed": "颐",
+    "question": "占官之升迁",
+    "analysis": "寅木官星持世，临月建旺相，虽被申日冲克，喜申子辰合成水局以生官，不独无害，定然三月高迁。果于三月升任云南太守。夫应即升者，乃因得水局以生扶也；应三月者，辰土出空之月也；应云南者，世与官星皆在六爻之故。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "三合局可以构成聚合动力，整体性地作用卦中的目标。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-11",
+    "title": "占弟被论，吉凶如何？ · 困之恒",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "困",
+    "changed": "恒",
+    "question": "占弟被论，吉凶如何？",
+    "analysis": "酉金兄爻为用神，午月克之，未日生之，可以相敌。但不宜又动出午火相克，正所谓最怕他爻增克制。彼问：有大害否？余曰：午火为月建动于卦中，谓之入卦者更见刚强，又谓之月建作忌神为祸不浅，大凶之象。又问：凶在何时？余曰：酉金兄爻化退神，今岁辰年太岁相合，自是无妨，恐退至申年而无路矣。果于本年下狱，至申年而被重刑。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "如果动爻与变爻皆出现用神备选，一般是取动而舍变。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-12",
+    "title": "占开铺面 · 艮之明夷",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "wealth",
+    "hexagram": "",
+    "changed": "明夷",
+    "question": "占开铺面",
+    "analysis": "世临寅木，得令当时，目下开张，可许热闹。独嫌日辰克世，世化回头之克，生少克多，又是六冲卦，六冲不久。彼曰：或是伙计不同心？或是别有他故？余曰：鬼在身边须防疾病，伙计从此变心，必受其累。果于六月得痢疾，至八月未愈，伙计盗财几尽，鸣之于官，分文不获。此谓之旺相当时无伤，过时有害。应六月者，木墓于未也；伙计变心者，应爻申金，秋天当令而冲克世爻也。财被盗尽者，子水财爻落空亡也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "自占事，有两处分析核心，一是用神二是世爻，其一被伤便知祸福。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-13",
+    "title": "占妹临产吉凶 · 火地晋",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "晋",
+    "changed": "",
+    "question": "占妹临产吉凶",
+    "analysis": "酉金兄爻为用神，月令克之，日建生之，许之无碍，明日卯时必生，果于次日卯时生，母子平安，应卯时者。酉金与辰日相合也。黄金策曰：若逢合住，必待冲开。 此月克而日生，无增克制或帮扶也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "日月对爻的旺衰，有分力度高低，合者建者为高，生者克者为低。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-14",
+    "title": "占子痘症 · 履之中孚",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "履",
+    "changed": "中孚",
+    "question": "占子痘症",
+    "analysis": "申金子孙为用神，月生日克，可以相敌，但不宜爻中动出午火又来克之。幸午与未合，目下不碍，防丑日冲去未土，火来伤金则危矣。果卒于丑日。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "当动爻出现“三绊”，待逢冲之时便是的应期，谓之“冲绊”。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-15",
+    "title": "自占病 · 遁之姤",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "遁",
+    "changed": "姤",
+    "question": "自占病",
+    "analysis": "世爻午火临日辰，本主旺相，不宜申金月建生亥水回头克世。卒于亥月。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "问病，子孙外动克世为吉利，但世爻变出子孙回头克却为凶兆。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-16",
+    "title": "占仆何日回 · 夬之履",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "夬",
+    "changed": "履",
+    "question": "占仆何日回",
+    "analysis": "亥水财爻为用神，亥为月破，临日建而不破，不宜重叠四重土动以伤之，谚云：双拳不敌四手。不独难望其归，犹防不测。果于午月卯日得信，中途已遭害矣。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "玄武持世，多寓意事主，心中藏有不想坦言的隐晦私念。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-17",
+    "title": "占生产 · 剥之观",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "剥",
+    "changed": "观",
+    "question": "占生产",
+    "analysis": "子孙子水化绝变鬼，本日落草而亡。却是青龙临子孙，亦可谓之喜耶？",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "卦意分析法中，有一种用于代占的“用忌互化”法，以变意断凶。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-18",
+    "title": "占兄病 · 屯之震",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "屯",
+    "changed": "",
+    "question": "占兄病",
+    "analysis": "子水兄爻为用神，卦中忌神、元神同动。戌土动生申金，申金动生子水，月建又生子水，主戊申日沉疴复起，岂可谓之“蛇动主死，虎动主丧”耶？",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "逢旺相式“特殊日月组合”的爻，往往可以逢动克而不伤。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-19",
+    "title": "占会试 · 观之否",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "观",
+    "changed": "否",
+    "question": "占会试",
+    "analysis": "青龙加未土文章持世，动化回头之生，日建五位作官星，共来生世，首唱无疑。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "六神的寓意作用，多应用于细节层面，从属于吉凶判断。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-20",
+    "title": "占官事罪之轻重 · 巽之涣",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "legal",
+    "hexagram": "",
+    "changed": "涣",
+    "question": "占官事罪之轻重",
+    "analysis": "世临卯木，既墓于未月，又遇酉金鬼动，冲克世爻，加临白虎，谓之白虎衔刀，主罪之凶极。彼问凶在何时？余曰：酉金化午火，目下无碍，秋后防之，果至秋典刑。所谓逢龙更吉，遇虎加凶也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "月令对爻，吉凶层面只有旺相休囚，应期细节层面方见生旺墓绝。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-21",
+    "title": "占岁考 · 坎之困",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "困",
+    "question": "占岁考",
+    "analysis": "世爻子水，丑月合之，申日作父母而生世，卦中之申金又动，兼是六冲变六合，卦称全美，上等无疑。果考一等，即于子科高发。后探之，前试考过四等，所以六冲变六合，先否后泰之象也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "细节层面，卦之主象寓意事态的过去现状，卦之变象则寓意将来。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-22",
+    "title": "占讼事 · 地天泰",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "legal",
+    "hexagram": "泰",
+    "changed": "",
+    "question": "占讼事",
+    "analysis": "虽爻逢六合，但不宜戌月冲世、卯日克世，而应爻暗动，月建生之，彼之得志，官事必输。后果被杖。被杖者，卯木克世之故。用神受克，六合有何益哉？所以凡得诸合，若世爻失陷者，难以吉断。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "特殊日月组合不单可以改变动兆，还可以直接影响安静的世用。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-23",
+    "title": "占出行 · 明夷之小过",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "明夷",
+    "changed": "小过",
+    "question": "占出行",
+    "analysis": "世动，被子日合住，必有事绊，不能动身。卦中子动变鬼，防儿女少安。彼曰：正因小女多病，男家催婚，今欲往外求取财物，以备妆奁。余曰：所得何病？彼曰：血枯成劳。余曰：恐不能去，卯木子孙，申月绝之，子日刑之，且又动而变鬼，令媛恐嫁之不及矣。后因女病重，此人未去，女死辰日。夫应不去者，世动而逢合也。女死辰日者，卯木子孙变辰土之故。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "明确时段范围的行人之问，如果出现“三绊”，此为真绊。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-24",
+    "title": "占已悔婚，将来成否？ · 离之旅",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "旅",
+    "question": "占已悔婚，将来成否？",
+    "analysis": "此卦从来难以吉断，因得屡验六冲变六合，散而复聚之象，离而必合，此婚一定还成。果于次年三月仍成婚。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "卦出六冲与六合互变，在一定条件下，这信息可以用于吉凶定性。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-26",
+    "title": "占官差得否？ · 泰之明夷",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "泰",
+    "changed": "明夷",
+    "question": "占官差得否？",
+    "analysis": "占官差，以官鬼为用神。此卦辰土持世，寅木官鬼克之，因世爻空，即于壬寅日得差，次年三月故于中道，岂可谓之用克世勿作凶看。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "掌握用神克世的格局趋势，必须了解事情的性质，世用的旺衰。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-27",
+    "title": "占病 · 天风姤",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "姤",
+    "changed": "",
+    "question": "占病",
+    "analysis": "医者执此卦问曰：其人得病，固是危灾，余命病人占药可能救否？此卦月建巳火，应爻午火生世，病必可救，如何服药无灵？余曰：卦甚明，乃君错看。夫占药，以子孙为用神，父母为忌神。此卦亥水子孙月破无根，申日生之而不起，世父克子，所谓父母持世，妙药难医，服药如何望效？非卦不准，乃尔断不灵。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "问药效，应该取子孙爻为用神，取用与问自身病况是有区别的。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-28",
+    "title": "自占病 · 同人之旅",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "同人",
+    "changed": "旅",
+    "question": "自占病",
+    "analysis": "自占病，世为用神，世爻亥水子日拱之，又得申金元神动而相生，乃不死之症。独疑申金墓于丑月，其不能生乎？．．．．．．卒于交春之日。 １、选取用神：自占疾病，世为用神，原由见上述卦评。此卦亥水持世，取为用神。 2、吉凶判断：作者一开始认为卦属吉利，后来又怀疑元神申金入月墓不能生世。可以说，这卦在判断上出现了失误，失误之处有二：一是误以为元神申金之动，可生旺用神，但事实上，他忽视了明动的父母卯木，其疏忽的关键，是居然没有发现卦中兄弟午火正受日令冲动这个信息点，以作者之能，若能发现午火受日令冲动，定必马上就能醒悟到，卯木明动的因由是为了去生旺午火，使午火能在兴旺的状态下，受日冲成为暗动，明暗两动的木火联手，构成了木生火克金的复合连动，使元神申金不能生世，养命的元神申金被废，令卦象变成凶兆。失误之二是作者牵强地认为，可能是申金被月墓不能生世而致凶，他也不敢肯定自己的判断，所以要再占。很明显，这说法站不住脚，在吉凶层面，并不存在生旺墓绝，所以不存在月墓，此丑月对申金，作用力只能是生而非墓。有人认为，凶的真正原因是元神申金动而化月破，使申金成为无用动爻不能生世，这说法也不对，这个申动化破属于假化破而非真化破， 因为申金动变未土是回头生，动能通过申金传到未土，在未土身上转了一圈，又回到了动爻申金本身，变爻未土不是动能趋势的终点，只能算是动能的中转站而已。只有终局遭破，已失去扳回机会的，才算是真破无用。 3、应期细节：既已定性为凶兆，凶断凶应，应期正是冲去元神申金的寅期，寅月应祸的信息就很清晰了。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "卦中元神发动，但受克被废，也是定性为凶的卦理依据之一。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-29",
+    "title": "占晴 · 大壮之夬",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "大壮",
+    "changed": "夬",
+    "question": "占晴",
+    "analysis": "申金子孙动化进神，申酉日大晴。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "应期层面的卦理，爻动而化进神，逢值、逢合、逢进之期应事。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-30",
+    "title": "占一月阴晴 · 坤之师",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "师",
+    "question": "占一月阴晴",
+    "analysis": "或曰，父持月建，阴雨连旬，此卦巳火父动，又是父化兄，风雨靡常，此月必涝。余曰：书中固有此说，余试不验，明日巳日必雨，他日未必。果于次日小雨。所以前篇余辟其阴雨连旬之谬也，后贤不可不察之。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "动爻与其变爻的信息，昭示了事态发展变化的先后过程。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-31",
+    "title": "占女痘 · 坤之师",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "师",
+    "question": "占女痘",
+    "analysis": "酉金子孙，虽则春令休囚，得日辰生之，二爻巳火动而克金，幸得未日冲动丑土，火动生土，土动生金，花虽密而全生。彼曰：目下甚危。余曰：不妨，今日未、申时有救。果于申时遇明医救治。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "受日冲之爻，同时若得动爻生旺，即可成为暗动。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-32",
+    "title": "占父近病 · 离为火",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "",
+    "changed": "",
+    "question": "占父近病",
+    "analysis": "近病逢冲即愈，彼问应期，余曰：尔再占之。（后凭再占之卦，断得乙酉日全愈）",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "问近病若出现六冲静卦，因没有动力影响，凭六冲即可断吉。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-33",
+    "title": "占妻病 · 萃之比",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "萃",
+    "changed": "比",
+    "question": "占妻病",
+    "analysis": "问来人病得几时？彼曰：三月病起。余曰：卯木财空，明日出空，必定退灾。彼曰：医家不下药矣。余曰：不妨，亥水子孙独发，克去世爻之鬼，应在明日寅日者，寅与亥合，合起子孙之日，尔将无忧。果于次日退灾，不药而愈。亦不独此，又因卯木财空，次日出空而退灾。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "占近病的经验教条，只要卦见用神旬空，便是短期无碍之兆。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-35",
+    "title": "占本日阴晴 · 屯之临",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "屯",
+    "changed": "临",
+    "question": "占本日阴晴",
+    "analysis": "寅木子孙化进神，今日大晴，五爻戌土鬼动，戌亥时黑云必起。果验。果于戌时，星辰无光。若以一日之烟雾断者，错也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "一天时段之测，可利用爻位排列的顺序，推算事态的进程变化。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-36",
+    "title": "占求财 · 风天小畜",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "wealth",
+    "hexagram": "小畜",
+    "changed": "",
+    "question": "占求财",
+    "analysis": "应临月建之财以克世，许之必得。问何日到手？余以次日辛丑冲动未土，必得。后却得于辰土出空之日，此乃舍其不空而用旬空也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "用神是为吉凶而定，特殊信息是为应期细节而显。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-37",
+    "title": "占辩复 · 风山渐",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "渐",
+    "changed": "",
+    "question": "占辩复",
+    "analysis": "子孙持世，官临应爻，禄位已属他人矣，万难复职（后果然不准复职）。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "通过与事情对照，取信息符合现状的爻为用神，这也叫“客观取用”。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-38",
+    "title": "占子痘症 · 大壮之乾",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "大壮",
+    "changed": "",
+    "question": "占子痘症",
+    "analysis": "六冲变六冲，花未发而先谢，又是伏吟之卦，皆为凶兆，子孙虽遇生扶，难保其吉也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "变而不变，叫“伏吟”，动爻伏吟仍有用，世用伏吟却衰败。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-39",
+    "title": "占夫妇将来和好否？ · 地天泰",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "泰",
+    "changed": "",
+    "question": "占夫妇将来和好否？",
+    "analysis": "兄爻持世，以克妻财，幸亥水财爻，酉月生之，财旺，难于克害。彼曰：目下不和，将来和好否？余曰：巳日冲动亥水，又临驿马，妻财临马而暗动，心去难留，生离之象也。后竟生离。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "无明动变卦，谓之静卦，所以即使有暗动存在，还是属于静卦。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-40",
+    "title": "占子痘症 · 家人之离",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "家人",
+    "changed": "",
+    "question": "占子痘症",
+    "analysis": "巳火子孙，既当春令，子孙旺相，许之可治。后死于寅日寅时，始悟月建在寅，日建在申，与子孙巳爻共作三刑，无他爻之伤应凶，数十载独此一卦。至于子卯、丑戌、辰未亦有验者，皆附和为凶也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "六爻中有一种通过两动连接寓意吉凶的卦意理论，称为“搭桥”法",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-41",
+    "title": "占寻地 · 革之既济",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "革",
+    "changed": "既济",
+    "question": "占寻地",
+    "analysis": "父母为用神，申金父母回头生而生亥水，世爻虽则休囚，逢生为旺，只嫌寅日冲去申金，必至今秋七月当令始得其地；父临申酉，地在西南，所得者，乃财丁之地；至申年，龙兴运至，发旺不小；世衰而化生，凶中有吉。果七月得地于西南，卯年安葬，酉年长子登科，三男亦中武魁。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "动爻变出回头作用之爻，即使变爻遭破，吉凶层面也属于假破。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-43",
+    "title": "占弟兄和好否？得济否？ · 大有之乾",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "大有",
+    "changed": "",
+    "question": "占弟兄和好否？得济否？",
+    "analysis": "兄弟临月建，未土父动以相生，又化出兄爻，余曰：弟兄固多，只有一属猴者得济。彼问何故。余曰：神兆机于动，动而变出以临月建，自是超群拔类。彼曰：果有舍弟属猴，曾叨乙榜，余三人皆从别业。迟一科，又登甲榜。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "根据分析需要，动爻有的时候，可以成为变爻的身份“替身”。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-44",
+    "title": "因卦理存有疑问，请病人之母再占一卦 · 离之大有",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "",
+    "changed": "大有",
+    "question": "因卦理存有疑问，请病人之母再占一卦",
+    "analysis": "母占子，子孙为用神。丑土子孙，虽逢月建，不宜动化寅木回头之克，目下无妨，交春木旺土衰，必死。又合前卦亥水世爻，得申金元神相生，寅月冲去申金，则危矣。果卒于交春之日。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "自己不明白卦象提示要求别人再占的，换任何人，都属于“连占”。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-45",
+    "title": "占以艺搏财 · 坤卦",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "wealth",
+    "hexagram": "",
+    "changed": "",
+    "question": "占以艺搏财",
+    "analysis": "世克应，乃为我胜。但因巳日冲动亥水之财，反生应爻，艺虽精，不能取胜，幸卦逢六冲，必不终局。果因他事而散，所负无几。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "占竞争博弈，应爻有时代表对手，有时代表事端，须仔细分辨。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-46",
+    "title": "占南行 · 大有之大壮",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "大有",
+    "changed": "大壮",
+    "question": "占南行",
+    "analysis": "应爻官星动而生世，为官贵相生，虽则可喜，但嫌巳火墓于戌月而又化墓，生我之官爻既入墓矣，乌能生我？且六冲之卦，疑为不吉。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "作用他爻的动爻化墓，不但有用，而且带有指导的暗示信息。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-47",
+    "title": "又占南行，仍 · 大有之大畜",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "大有",
+    "changed": "大畜",
+    "question": "又占南行，仍",
+    "analysis": "余疑又得此卦，巳火虽则生世，但临月破，破则不能生我，去之何益，况间爻酉金兄动，乃阻隔耗财之神，疑之，不行。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "动爻去合静爻，这叫趋合，是否有利要视被合对象的旺衰程度。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-48",
+    "title": "再占出行 · 大有之大壮",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "大有",
+    "changed": "大壮",
+    "question": "再占出行",
+    "analysis": "连得三次，余始悟曰：此行至明岁三四月，必然如意。巳火之官动而生世，目下虽破衰入墓，明年三月冲开戌墓，巳火至巳月，当令得时，不空不破，旺相而生世矣，随于巳日就道。行至中途，遇旧日相识，其母新故又被回禄，缺乏资斧，意有同行之念。余始悟次卦大有之大畜，卦中酉金兄动，乃附载同行之人也。数已早定，余许之同行。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "爻动若遭遇破散，到它逢值逢合的时段，就是这动爻发力的应期。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-49",
+    "title": "又遇到知己，谈及某处有奇门抄本，希望一起去买，但要绕道两日。卜此举利害 · 大有之大壮",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "大有",
+    "changed": "大壮",
+    "question": "又遇到知己，谈及某处有奇门抄本，希望一起去买，但要绕道两日。卜此举利害",
+    "analysis": "余对友曰，卦得之四次，非令我买书，乃促我行也。竟行，至地头，已二月矣。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "卦象的显示规律，还带有“舍远报近，舍轻兆重”的特征。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-50",
+    "title": "占未来乡试趋势 · 水地比",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "比",
+    "changed": "",
+    "question": "占未来乡试趋势",
+    "analysis": "父爻巳火临月建，文星旺矣！独嫌官星持世，卯木旬空，卯科方能得意。子年占，果于卯年登科。应卯年者，太岁填实而不空也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "六神中的白虎，可以作为哀怨、不满、抱怨、愤怒的情感反映信息。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-51",
+    "title": "占父任滇南，何时得信？ · 地泽临",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "临",
+    "changed": "",
+    "question": "占父任滇南，何时得信？",
+    "analysis": "占信者，朱雀巳火父母为用神。日辰子水克巳火，即为忌神；戌月，乃巳火之墓，亦为忌神。此巳火月墓日克，音信杳无之兆也，而世爻卯木，虽遇日生月合，何益于事？占后，迟四年得信，知父已遇害矣。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "应期卦有真假之分；真应期卦，也应注意万一没有应期的信号。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-52",
+    "title": "再占问辨复，占 · 火地晋",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "晋",
+    "changed": "",
+    "question": "再占问辨复，占",
+    "analysis": "余曰，今日之卦与昨日相同，世爻破而入墓，官星两现皆空，辨复殊难。后果然此职难复。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "卦得用神克世，长占必凶，用旺世旺反而是短期成事的象征。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-53",
+    "title": "再占功名，又 · 恒之大过",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "恒",
+    "changed": "大过",
+    "question": "再占功名，又",
+    "analysis": "余曰恭喜，此地爵位虽已失矣，速行援例，再任他方。彼曰：何以见得？余曰：持世官星，破而入墓，所以知其失就矣。幸五爻官化进神，明是再任之官也。已而辨复不准，后援例，于巳年补陕西庆阳任知府。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "卦显有“简问多现”的规律，问卦意念宜单一明了。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-54",
+    "title": "占开铅矿有财否？ · 益之中孚",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "wealth",
+    "hexagram": "益",
+    "changed": "中孚",
+    "question": "占开铅矿有财否？",
+    "analysis": "兄爻旺动，动而克世劫财，非大破其财而不止。彼曰：已开两月余矣，所费数百余金，若无财，余即止矣。余曰：兄动化进神，正是破耗之时，恐欲罢不能。后闻此商开矿，直至水泉涌出而止。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "动空化空皆为假空；动化进神源源不绝越放越大。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-55",
+    "title": "占本日阴晴 · 升之恒",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "升",
+    "changed": "恒",
+    "question": "占本日阴晴",
+    "analysis": "丑土财动，化出午火子孙，午前虽晴，常有浮云掩日，自午时之后，漫天红日无云。故财爻虽主晴明，不免无云，必至午时而见子孙，始大晴也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "动而回头生克的应期，可会是变爻逢值逢合之时。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-56",
+    "title": "命再占之，又 · 艮之升",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "升",
+    "question": "命再占之，又",
+    "analysis": "午火父动克子，虽有制服，但嫌鬼变子孙，须防寅日。已而卒于寅日。夫应寅日者，午火父爻长生于寅也，又应前卦申金子孙化伏吟，寅日而冲申也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "代占见鬼用互化，若非鬼作元神，定为凶兆。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-57",
+    "title": "再占父近病何时痊愈， · 大过之困",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "大过",
+    "changed": "困",
+    "question": "再占父近病何时痊愈，",
+    "analysis": "乙酉日全愈。酉鬼逢空，出空之日而生亥水，果甲申日起床，乙酉日大愈。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "再占的信息显示，往往属于有的放矢，强化突出某部分的专题。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-58",
+    "title": "占以父柩附葬祖茔 · 复之坤",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "复",
+    "changed": "",
+    "question": "占以父柩附葬祖茔",
+    "analysis": "世爻被克，不宜附葬。后竟葬之。葬不几日，腰疼欲死，欲迁其坟。余曰：无庸迁也，卦中世爻被克，幸而旺相，土来克水，命道安土神则吉。果安后而愈。余曰：目下虽不迁改，终必迁改。彼问何故。余曰：卦化六冲，不久之象。果于子年死母，起此冢合葬于他处焉。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "问事而间爻发动，或事有阻隔，或节外生枝。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-60",
+    "title": "占已娶有夫之妇，夫回成讼，断离否 · 困之兑",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "legal",
+    "hexagram": "困",
+    "changed": "",
+    "question": "占已娶有夫之妇，夫回成讼，断离否",
+    "analysis": "财爻持世，美姻缘也。但凋零寅木被日辰冲散，且又六合变冲，不惟断离，须防有罪。彼曰：业已状告奸谋，不知何如？余曰：世爻，变爻与日辰共作三刑，汝两人俱难免杖责。后审出奸娶，男女皆杖而离之。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "世用合一，一荣俱荣，一损俱损。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-61",
+    "title": "寅月己亥日占收货， · 颐",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "颐",
+    "changed": "",
+    "question": "寅月己亥日占收货，",
+    "analysis": "古以财爻衰者当收，此卦辰戌之财衰而不遇生扶，谓之无根，将来终不得价，不可收买。不听，后存货堆积四年，朽坏大半，大亏其本。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "占长事，得静卦用神持世，但卦内无元神，仍属凶兆。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-62",
+    "title": "辰月丁亥日占辨复， · 萃之革",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "萃",
+    "changed": "革",
+    "question": "辰月丁亥日占辨复，",
+    "analysis": "内卦亥卯未合成财局，生世爻巳火之官。世爻巳火，驿马加临，亥日冲之而暗动，须莫惜费，未月定蒙题允，即得美缺。后于未月果得题复，补楚中。应未月者，乃实空之月也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "三合局生世生用，乃利益重大或利益长久之兆。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-63",
+    "title": "本日卯时占何日雨 · 小过之旅",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "小过",
+    "changed": "旅",
+    "question": "本日卯时占何日雨",
+    "analysis": "即于辰时起云，辰未巳初，雷雨交作。应辰时者，戌日冲辰父而暗动；雷雨交作者，戌化巳火鬼也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "占天时，父母发动变官鬼，乃雷雨交加之象。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-64",
+    "title": "午月丁亥日占本日阴晴， · 遁之否",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "遁",
+    "changed": "否",
+    "question": "午月丁亥日占本日阴晴，",
+    "analysis": "或以兄动为风云，今日犹是阴天。余曰：申时见日。彼问故？余曰：申金兄爻为云，化出卯木财爻，是由云中变出日色之象。果一日阴云，申时而见日，次日卯时大晴。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "事态趋势变幻，离不开“动始变终”的原理。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-65",
+    "title": "戌月戊辰日占终身功名有无， · 山风蛊",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "蛊",
+    "changed": "",
+    "question": "戌月戊辰日占终身功名有无，",
+    "analysis": "日月作财星生世，白虎临金官持世，若入文途，必以援例；若入武途，可以立功。后此人弃文从武，拔营破寨，奋勇当先，主帅嘉之，即以官职。不出五载，屡建奇功，官至元戎将军。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "细节上，白虎金官代表武职；朱雀木官寓意文途。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-66",
+    "title": "巳月戊戌日占财， · 风雷益",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "wealth",
+    "hexagram": "益",
+    "changed": "",
+    "question": "巳月戊戌日占财，",
+    "analysis": "辰土财爻持世，因值旬空，戌日冲空则实，本日即得。已如其卜。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "静爻遭遇冲空，即成暗动。应期也急速，更可以成为现状信息点。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-67",
+    "title": "占将来有官否？ · 兑之讼",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "讼",
+    "question": "占将来有官否？",
+    "analysis": "官动生世，世动化进神，显然有官之象。但官逢月破，世遇旬空，然此空犹有日辰相冲，冲空则实不为空矣。果于巳年袭长房世职。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "世用在外力作用的同时，若自身又发动，外动是过程，内动为结局。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-68",
+    "title": "亥月己丑日再占将来有官否？又 · 水地比",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "比",
+    "changed": "",
+    "question": "亥月己丑日再占将来有官否？又",
+    "analysis": "命若无官，如何得官星持世？今既前卦得官动生世，后卦得官临世位，食禄王家终须有日。彼问应在何年？余曰：前卦官临月破，应定实破之年。果于巳年袭长房世职。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "再占卦的信息重心，在于回答疑惑。应期则要参考前卦综合判断。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-69",
+    "title": "辰月戊子日占父归期， · 乾之夬",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "夬",
+    "question": "辰月戊子日占父归期，",
+    "analysis": "父母持世，破而化空，既无日生，又无动助，以古法断，作用神而无气，其父不能归也。余不以此断，竟以朱雀临父动而持世，卯日有信，午未日必归。果于卯日得信，乙未日抵家。得信于卯日者，破而逢合之日也；归于未日者，父化未土旬空，出空之日而到也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "占行人，用神化进化退并非旺衰的寓意，而是走远归近的信息。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-70",
+    "title": "（原文未注明） · ",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "蹇",
+    "changed": "",
+    "question": "（原文未注明）",
+    "analysis": "或曰，卦中辰戌父爻，月建又是父爻，明日辰日冲动戌父，必然有雨。余曰：戌临月破，如何有雨？阴云而已。果于次日常见阴云。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "静卦无急兆，意思是应期卦中若出现静卦，可以排除最近的应期。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-71",
+    "title": "占何日雨 · 坎之困",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "困",
+    "question": "占何日雨",
+    "analysis": "申金父动，庚申日雨，辛酉日半阴半晴，至亥日大晴。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "应期卦变出六合，应期迟缓之象。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-72",
+    "title": "占何日雨 · 大壮之升",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "大壮",
+    "changed": "升",
+    "question": "占何日雨",
+    "analysis": "午火父动，未时大雨，酉时即晴。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "应期之问，用神临日令发动，或当日应事；临月令发动，当月应事。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-73",
+    "title": "占后运功名 · 艮之观",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "观",
+    "question": "占后运功名",
+    "analysis": "寅木官星持世，被申金动而克之，今年七月必有凶非。彼曰：看因何事？余曰：应动而克世，必系仇家。又问：“于功名碍否”？余曰：若非子水动摇，去位必矣，幸有子水接续相生，降调离任不免耳。次日，呼余入署。有知易理之幕客而问曰：“既知子水接续相生，法云忌神与元神同动，官与世爻得两生也。今冬升兆，如何反曰离任”？余曰：子水破而化空，卜书有曰：“虽有如无。”作元神而无用。余不依古法断者，盖神兆机于动，动必有因，所以断之降调而已。命下之日，若在冬至月，始有此验，倘在他月，子水而未实破，还不可知。果于七月，彼此揭参，结成大非。冬至月事结，降级调用。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "吉凶层面动爻旬空、月破依然有用，但化破就成了无用动爻。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-74",
+    "title": "占父出外一载无音，问平安否 · 涣之坎",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "涣",
+    "changed": "",
+    "question": "占父出外一载无音，问平安否",
+    "analysis": "卯木父爻，动而生世，又化子水回头生，许之在外平安，世空者速至，交春即归。果于二月，得意而回。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "问行人往归，世用旬空，或用神发动生克世爻，都将归期可盼。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-75",
+    "title": "占探亲东粤，带何货归来得利 ？ · 火山旅",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "旅",
+    "changed": "",
+    "question": "占探亲东粤，带何货归来得利 ？",
+    "analysis": "爻逢六合，世应相生，此行遂意。如问应买何物，余无此法，不敢相误，但喜既得吉卦，任尔冬月卖扇，夏天卖毡，亦得厚利。后此人买檀香翠羽而归，俱获大利。若依古法，则此卦酉金为财，可买珠宝玉石耶？财临玄武，可买水利鱼盐耶？",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "自占自事，只有用神去作用世爻，却没有世爻去作用用神。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-76",
+    "title": "衙役占官府可升否？ · 解之困",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "解",
+    "changed": "困",
+    "question": "衙役占官府可升否？",
+    "analysis": "官动化进神，秋来得令必迁。后报升于巳月。应巳月者，动而逢合之月也，申金又长生于巳，此乃动散而化空破，岂可谓之不进耶？",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "动而化进的同时，又是化破，吉凶层面化进是真，化破为假。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-77",
+    "title": "占子病 · 山地剥卦",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "剥",
+    "changed": "",
+    "question": "占子病",
+    "analysis": "子水子孙，与月建作合，卦无生扶，言克不言合也。又加日辰克制，辰日又冲动戌土，以克子水，只恐难过辰时。果辰时而卒，此乃合中遇克，病之不救。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "日月代表着事态的现状条件与环境，被日月皆克，现状定是不妙。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-78",
+    "title": "丙申日占文书， · 地天泰",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "泰",
+    "changed": "",
+    "question": "丙申日占文书，",
+    "analysis": "用神藏伏的分析方法，自有一套系统，其中伏飞关系构成其重要组成部分。古论中，有两种藏爻作用神定性为凶的经验教条：一是用神伏而空，二是用神伏而破。而这两个经验教条对比于伏飞理论，若出现彼此矛盾应孰重孰轻？此卦正是显示这方面问题的实例。按伏飞关系论，是寅木生用神巳火，伏生飞长生为吉兆；按经验教条论，是用神伏空只能论衰，野鹤显然是把伏飞关系提高到比古论经验教条更高的层次，所以他说“伏神既得长生，则为有气不空”，继而提出文书不成的原因是三刑，但无数的实例证明，三刑并不能应用在卦断的吉凶层面，更何况他把此例看作三刑成立，实在很牵强。我认为，倒是对话的另一方说对了，很简单，此卦不成的关键原因是用神空伏，由此我们了解到，在用神伏而空破的条件下，已经衰败定局，致使是存在伏飞关系也只能成为空架，原来这两个简单实用的经验教条，其理论的重要性还在伏飞关系之上，经验教条往往简单，但却十分实用。虽然此卦我与野鹤的论点完全相反，但这丝毫不影响野鹤先贤于我心目中的崇高地位。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "用神藏伏，或空或破，多为凶兆。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-79",
+    "title": "占子久出不归，生死何如？ · 坤卦",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "",
+    "question": "占子久出不归，生死何如？",
+    "analysis": "子孙持世，且临月建，未日生之，虽是六冲卦，然而子必归。果于子年建功，卯年得意而回，此应静而逢冲之年也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "静卦用神旺相，多在用神逢冲之期应事。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-80",
+    "title": "占乡试 · 恒之大过",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "恒",
+    "changed": "大过",
+    "question": "占乡试",
+    "analysis": "酉金官星持世，旺相当时，卯日冲之而暗动，又得五爻申金之官化进神，拱扶帮助，不独今秋折桂，明春定占鳌头。后果得连捷。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "拱扶之理，只可应用在日月对爻，却不能应用于爻与爻。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-81",
+    "title": "占伙居吉否？ · 谦之明夷",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "谦",
+    "changed": "明夷",
+    "question": "占伙居吉否？",
+    "analysis": "占宅舍，以父母爻为用神。此卦辰土父母动而克世，不宜徙居。彼曰：业已成矣，奈何？余曰：目前不妨，秋时不利。盖因辰土动化卯木，至秋，木被金伤，辰土来克世矣。不听，至七月地震，房屋倾倒，人眷被伤，此可谓之用克世不以为凶耶？",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "在细节层面，空爻有逢空必填的特征，为事外拓展分析提供了窍门。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-82",
+    "title": "占久病 · 困之兑",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "困",
+    "changed": "",
+    "question": "占久病",
+    "analysis": "世爻寅木化出巳火，寅能刑巳，三刑少申字，防申日之危。果卒于申日申时。此乃少一字，待后来申日补之，岂可谓少一字不成三刑耶。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "占病，用神在无动兆影响下，近病逢六冲多愈，久病见六冲趋凶。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-83",
+    "title": "占升迁 · 萃之否",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "career",
+    "hexagram": "萃",
+    "changed": "否",
+    "question": "占升迁",
+    "analysis": "巳火官星持世，又临日建，书曰：“官临日月即升。”且巳日冲动亥爻，与发动之未爻欲成三合，因少卯字，明年卯月必升，此乃虚一待用也。果升卯月。岂可谓之少一字不成合耶。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "三合缺一成局之理，只能用在应期细节层面，不能用之于吉凶定性。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-84",
+    "title": "占何年生子 · 屯之节",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "屯",
+    "changed": "节",
+    "question": "占何年生子",
+    "analysis": "寅木子孙持世而化进神，寅木旬空，卯木空而且破，许之寅卯年，实空实破，一定连生。此人妻无所出，婢女极多，于子年占卦，及至寅卯年，妻婢同生，连生九子焉。古以动日月而化空破，且许不进，此卦旬空化空破，亦能进也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "卦象就是现实的信息倒影，过去现状未来的轨迹尽在卦爻之中。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-85",
+    "title": "占母病 · 夬之大壮",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "夬",
+    "changed": "大壮",
+    "question": "占母病",
+    "analysis": "巳火父母伏于寅木之下，飞来生伏，月建又作父母之元神，太夫人已遇良医矣，今日酉时必有喜信，巳月痊愈。果于酉时，家人报某官送来医者，老太服药对症，称包治，许四月大愈。应酉时得信者，酉金子孙持世，酉时闻信而喜悦也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "事卦题目，反映的不是事卦特征，却是心态信息，称为“暗心态卦”。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-86",
+    "title": "占病 · 谦之蹇",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "谦",
+    "changed": "蹇",
+    "question": "占病",
+    "analysis": "亥水子孙长生于申日，世遇日建之生，虽化戌土之克，春令土衰，卯月克制有救，无妨。果愈于丁亥日。岂知卯木虽克戌土，却有相合之意，亥水虽遇长生，而戌土亦得长生于申，后至巳月，亥逢月破，巳火生助戌土，谚云：“斩草不除根，萌芽依旧发。”仍复旧病而死。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "应期层面，动变之爻逢月合，多指该爻将于打后三个月内发力。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-87",
+    "title": "占子病 · 姤之大过 ",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "姤",
+    "changed": "大过",
+    "question": "占子病",
+    "analysis": "彼谓父母旺动，用爻亥水子孙而无气，本为凶兆，喜得用爻值旬空而避之，至丙子日而愈。盖丙子者，则前面已过，又是亥水子孙，值子日以临帝旺之故耳。野鹤曰：此论非理。诸占，最恶者忌神，既动于卦中，祸已萌矣。用神静者，逢冲之日遭害；用神动者，逢值合之日遭伤；用神破者，实破之日而遇；用空者，出空之日相逢。是乃未曾出空，可以避之，出空必遇其害，岂可曰出空则前面已过，反不受其祸耶？此说谬也。余得其验者，元神动于卦中，用神空者，出空之日得福；忌神动于卦中，而用神空者，出空之日逢殃，屡占屡验，独近病逢空不论。凡占近病，用神得遇旬空者，不拘日月动爻克害，用神出空之日即愈，独此一事论空不论克也，他占皆忌。此卦定是占子近病，不悟近病逢空即愈，而曰诸事皆可避之，欠当，宜删之。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "世用在旬空状态下遇到克伤，一样会遭到损害，不会因空避祸。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-88",
+    "title": "占自陈何如？ · 恒之升",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "career",
+    "hexagram": "恒",
+    "changed": "升",
+    "question": "占自陈何如？",
+    "analysis": "酉官持世，破而且空，又动出午火相克，不独削职，五六月还见凶灾。或曰：幸得世应相生，又变升卦，须相救解。余曰：自占自陈，与应何干？五月，果下廷尉。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "六神可以立体组合分析，其中陈武组合，勾陈为表象，玄武为内在。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-89",
+    "title": "占本月月令 · 遁之姤",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "遁",
+    "changed": "姤",
+    "question": "占本月月令",
+    "analysis": "世爻午火，动化亥水回头之克，辰年占卦而午年子月死，卜月令而示寿元，此亦占近而应远也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "卦象往往更重视短期趋势的提示，占远应近比占近应远更为常见。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-90",
+    "title": "占求婚成否？ · 噬嗑之比",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "噬嗑",
+    "changed": "比",
+    "question": "占求婚成否？",
+    "analysis": "财爻持世化进神，巳火子动而生世，但因巳火化子水回头之克，必待午日冲去子水，午火又合世爻，其婚必成。果于午日允婚。或曰：间爻酉金鬼动，岂无阻耶？余曰：鬼化退神，虽有破阻，然而无力也。此卦世爻未土动化旬空，古以动日月而化空，且不能进，今动散而化空矣，亦能进也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "短事之问见多动，应先剔除无用动爻再分析，吉凶趋势立现。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-91",
+    "title": "占随官上任 · 比之井",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "比",
+    "changed": "井",
+    "question": "占随官上任",
+    "analysis": "世临官星，值月建而旺，必能随往，但内卦反吟，定有反复，又不宜世爻绝于申日，复又化回头冲克，主此行不吉，不去为上。后因官掣签，所得之缺近贼营，辞不去。及官赴任后，忽因他故，仍行随往。至七月，贼破城，与官同害。同官被害者，世爻与官鬼同受酉金之冲克也，已辞而复去者，卦得反吟故也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "爻变回头冲克谓之“凶反吟”，变爻名为相冲实质相克。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-92",
+    "title": "占本年冬令得官差否？ · 节之需",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "节",
+    "changed": "需",
+    "question": "占本年冬令得官差否？",
+    "analysis": "丑土官动化进神，许丑月必得。果得于丑月。古以动日月化空破，谓之不进，此卦动非日月而化破，亦能进也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "主卦象寓意事态的过去现状，变卦象则预示事态的趋势未来。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-93",
+    "title": "占贸易 · 比之井",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "比",
+    "changed": "井",
+    "question": "占贸易",
+    "analysis": "此人常往外方贸易，偶尔闲问：明岁利于何方？卦得世爻卯木，动化酉金冲克，七月占而八月死。犹神告曰：大数已终，何必来年之问？",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "“白虎鬼”乃病祸灾星，它发动克世或持世受克，都应高度提防。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-94",
+    "title": "占风水 · 困之节",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "困",
+    "changed": "节",
+    "question": "占风水",
+    "analysis": "占祖茔，必有其故，明以告我，方敢决断。彼曰：“自葬后，功名被论，年近五旬，尚乏子息，或此茔之碍否？”余曰：龙自左脉而来，水亦从左而绕，源流水不归漕之故耳。彼曰：“何以知之？”余曰：亥水子孙，化申金生之，申为源流，寅日冲散。若能使水归漕，不至旁流者，明年起用，再拜丹墀，申岁必生麟种。彼问：“久远否？”余曰：六合化六合，万载安然。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "风水之问属于现状卦的范畴，卦中显示的都是现状信息。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-95",
+    "title": "上下两村因争田水相打，占 · 离之坤",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "",
+    "question": "上下两村因争田水相打，占",
+    "analysis": "内卦为我村，亥卯未合成木局；外卦为他村，巳酉丑合成金局。金来克木，彼赢我负之象，幸衰金不克旺木，不足畏也。况系六冲卦变六冲，有人解释，必不成讼非，后果劝散。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "占宾主，应该世应信息为重，世爻为主应爻为宾。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-96",
+    "title": "问此缺得否 · 乾之需",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "需",
+    "question": "问此缺得否",
+    "analysis": "旺官生世，此缺必得。只因寅午戌三合官局，内少寅字，须待寅日方妥。果于寅日递呈，特简题用，此应虚一以待用也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "三合缺一代补成局之论，只能用在应期细节层面，而不能用于定性。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-97",
+    "title": "占选期 · 乾之小畜",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "小畜",
+    "question": "占选期",
+    "analysis": "此卦若以古法断，午火官星一爻独发，当许午月。如以动而逢合，必待冲开，当许子丑之月。今余不以此断。午火明动，戌爻暗动，三合而少寅字，借月建以成三合，本月必选。果于本月选于闽中。夫应选闽地者，因世爻动于六爻，又是官临午火之故耳。此乃明动暗动，合成局也。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "卦中两爻动，日月补齐三合，乃成局，但也只能用于应期细节之断。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-98",
+    "title": "占子与人相打，可遇害否？ · 大壮之泰",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "大壮",
+    "changed": "泰",
+    "question": "占子与人相打，可遇害否？",
+    "analysis": "六冲变六合，必有人劝解。父爻持世而克子，乃父责子也，不受他人之害。顷之，有人相请论理，其子理亏，父执棍欲击，被劝而止。夫厮打不成者，乃六冲之变合也。父击子而被劝者，乃因日辰子水冲克世爻，故不能以击子。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "能对应事件现状的六冲六合互变，即可作为定性信息。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-99",
+    "title": "占出外贸易，财喜何如？ · 恒之豫",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "wealth",
+    "hexagram": "恒",
+    "changed": "豫",
+    "question": "占出外贸易，财喜何如？",
+    "analysis": "世爻酉金，化卯木相冲，乃反吟之卦。幸辰日合之，冲中逢合，又得戌土为财，暗动生世，虽则反复不常，却有财利。果此人去而复反者三，尽在中途发货。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "内反吟乃自身主观因素造成反复，外反吟则是外界环境造成反复。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-100",
+    "title": "占延师训子 · 否之乾",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "否",
+    "changed": "",
+    "question": "占延师训子",
+    "analysis": "以应为用神，世应相合，应临戌父，巳月生之，可称饱学。独嫌卦变六冲，合而变冲，不久之兆。彼问：“因何事不久？”余曰：子水子孙值旬空，卦中未土父动，防子孙灾变。后两月余，其子得病，辞师未久，而子亦亡矣。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "世动而变出与用神相冲之爻，是最终与人事背道而驰的信号。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-101",
+    "title": "占开典铺 · 大壮之巽",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "wealth",
+    "hexagram": "大壮",
+    "changed": "",
+    "question": "占开典铺",
+    "analysis": "世爻午火临月建，旺相当时，日冲不散，又化未土，乃为化合，得助得扶，堪称吉卦，但嫌六冲变六冲，用神虽旺，必开不久。果未经一载，因财东为事，抄没其家，而铺面收矣。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "内卦或外卦三爻全动化绊，为吉凶判断层面“真绊”的定式之一。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-102",
+    "title": "来人不言所事，占 · 巽之乾",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "",
+    "question": "来人不言所事，占",
+    "analysis": "问所占何事，彼曰：“代卜长辈功名。”余曰：功名须要亲占，代占难取用神，从不敢断。幸此卦显而易见，巽木化乾金，即为化回头克，为绝卦也，不必问名，寿亦不久。果于午月削职，七月而终。应七月者，卯月巽木旺，秋令必危。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "原卦变出原卦，不能单凭变象对主象的回头克，判定吉凶趋势。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-103",
+    "title": "占主病 · 离之坎",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "health",
+    "hexagram": "",
+    "changed": "",
+    "question": "占主病",
+    "analysis": "卦中六爻皆动，内外竞发事必折腾，似乎不应是好事，但摇出这种卦的几率实在太少，许多年中我也只碰到两个实例，有这般六爻全动的卦兆，也都是以凶兆告终，但如果据此就断定六爻全动的卦一定是凶，那似乎太武断。一般六爻全动，吉凶上反而容易清晰，吉凶层面其他的动兆可以一概忽略，只关注世用之动，祸福便了然于凶，如此例用神父母卯木动而化退神寅木，显出衰败趋势，即可定之为凶兆。一如前例，野鹤还是依据他的方法，凡见原卦变原卦而卦象又回头克的，一概定凶，所以他曰“离火变坎水回头克，冬令危矣！”。",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "六爻全动之卦，直接看世用之变，便可知吉凶趋势。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  },
+  {
+    "id": "woniu-104",
+    "title": "占索房价 · 坎之坤",
+    "source": "woniu336/liuyao（作者声明 CC BY-NC-SA 4.0）",
+    "sourceUrl": "https://github.com/woniu336/liuyao/blob/main/public/data/zengshan-cases.json",
+    "category": "general",
+    "hexagram": "",
+    "changed": "",
+    "question": "占索房价",
+    "analysis": "疑此卦坎水变坤土回头之克，此卦甚凶，房价事小，今年诸事，须宜谨慎。后于巳月，覆舟而死。占此应彼，神预告其凶，令人早知趋避也。古以占大事忌之，此卦岂非占小事而应大凶耶？！",
+    "outcome": "原注卦例；详见来源。",
+    "lesson": "灾卦所显，多与所问事件相关；且时效范围，多在半年之内。",
+    "tags": [
+      "外部授权案例",
+      "增删卜易",
+      "CC BY-NC-SA 4.0"
+    ]
+  }
+]
