@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14110d" media="(prefers-color-scheme: dark)">
+<meta name="description" content="观象起卦离线版：三数或报字起卦，推演本卦、互卦、变卦与体用，并给出解读。单文件运行，无需联网。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<title>观象起卦 · 离线版</title>
+<link rel="icon" href="__ICON_DATA__">
+<style>
+:root{
+  color-scheme:light dark;
+  --dsw-alias-bg-base:#f6f1e7;
+  --dsw-alias-bg-layer-1:#fffdf8;
+  --dsw-alias-bg-layer-2:#ede6d8;
+  --dsw-alias-bg-overlay:#fffdf8;
+  --dsw-alias-border-l1:#ded4c2;
+  --dsw-alias-border-l2:#c7b9a2;
+  --dsw-alias-brand-primary:#a64b2a;
+  --dsw-alias-label-primary:#241d15;
+  --dsw-alias-label-secondary:#6d6253;
+  --dsw-alias-state-error-primary:#a33a30;
+  --dsw-alias-state-warn-primary:#946314;
+  --dsw-alias-state-success-primary:#3f6f4b;
+  --dsw-alias-state-idle-primary:#8a8172;
+  --dsw-specific-sidebar-fill:#efe8da;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --dsw-alias-bg-base:#14110d;
+    --dsw-alias-bg-layer-1:#1d1914;
+    --dsw-alias-bg-layer-2:#27211a;
+    --dsw-alias-bg-overlay:#241f19;
+    --dsw-alias-border-l1:#3a3228;
+    --dsw-alias-border-l2:#514536;
+    --dsw-alias-brand-primary:#d08a63;
+    --dsw-alias-label-primary:#efe7da;
+    --dsw-alias-label-secondary:#a99d8b;
+    --dsw-alias-state-error-primary:#e08b7f;
+    --dsw-alias-state-warn-primary:#d8ad5c;
+    --dsw-alias-state-success-primary:#8fbf9c;
+    --dsw-alias-state-idle-primary:#8e8576;
+    --dsw-specific-sidebar-fill:#1a1611;
+  }
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%;margin:0}
+body{
+  background:var(--dsw-alias-bg-base);
+  color:var(--dsw-alias-label-primary);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+  overscroll-behavior:none;
+}
+#root{height:100%;height:100dvh}
+.boot-error{max-width:520px;margin:12vh auto;padding:28px;line-height:1.9;
+  border:1px solid var(--dsw-alias-border-l1);border-radius:16px;background:var(--dsw-alias-bg-layer-1);
+  font-family:"Songti SC","STSong","SimSun",serif}
+.boot-error h1{font-size:22px;margin:0 0 10px}
+.boot-error p{margin:0;color:var(--dsw-alias-label-secondary)}
+@media (max-width:640px){body{font-size:15px}}
+@media print{
+  body{background:#fff;color:#000}
+  .qg-form,.qg-history,.qg-actions,.qg-headRight,.qg-miniRow,.qg-disclaimer{display:none!important}
+  .qg-page{height:auto!important;overflow:visible!important;background:#fff!important}
+  .qg-wrap{max-width:none!important;padding:0!important}
+  .qg-grid{display:block!important}
+  .qg-card,.qg-section,.qg-hero{box-shadow:none!important;border-color:#ddd!important;break-inside:avoid}
+  .qg-hero{grid-template-columns:140px 1fr!important}
+  .qg-section{margin-top:10px!important}
+  .qg-panel{animation:none!important}
+  .qg-conclusion,.qg-do,.qg-guard{background:#fff!important}
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<noscript>本应用需要启用 JavaScript 才能运行；所有数据都在本文件内，无需联网。</noscript>
+<script>__APP_JS__</script>
+</body>
+</html>
