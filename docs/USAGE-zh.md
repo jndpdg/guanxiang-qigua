@@ -25,7 +25,7 @@
 
 卦库里的“天纪方法论”从公开的倪海厦《天纪》课程笔记提炼六条原则：先辨象再取数、假设—验证—对照结果、命卦地理合看、主次分明、象不孤立、边界与复盘。只作方法论摘要，不复制课程原文。
 
-资料来源页列出外部案例源：`woniu336/liuyao`（《增删卜易》100 条卦例；作者博客声明 CC BY-NC-SA 4.0。已全部内置 100 条并逐条标注作者与许可）、`qimister-code/liuyao-quanjie`（代码 MIT、内容 CC BY-NC-SA 4.0）、`eamanc-lab/fortune-telling-skills`、Zenodo 数据集等。另有 50 条从公版《增删卜易》原文自行整理，合计 150 条。
+资料来源页列出外部案例源与模型：`woniu336/liuyao`（《增删卜易》100 条卦例；作者博客声明 CC BY-NC-SA 4.0。已全部内置 100 条并逐条标注作者与许可）、`qimister-code/liuyao-quanjie`（代码 MIT、内容 CC BY-NC-SA 4.0）、`eamanc-lab/fortune-telling-skills`、Zenodo 数据集等。另有 50 条从公版《增删卜易》原文自行整理，合计 150 条。
 
 设置里可填 OpenAI 兼容接口（地址、模型、API Key），在结果里点“联网分析”把本卦结构、六爻表、应期候选和相近古例发给你自己的模型，做个体化分析。Key 只存本机 localStorage，仅发送到你填写的接口；不填则完全离线。
 
@@ -56,3 +56,6 @@ python -m http.server 8080
 ## 与 Harness 插件版
 
 插件版在 DeepSeek Harness 左侧栏「起卦」，与离线版共用同一套代码和数据；历史记录各自独立。插件版更新后刷新页面生效。
+
+
+新增“古法规则库”：内置 1263 条古法原文（来自 ROTl24/wenyao，MIT，来源《易隐》《卜筮正宗》《易冒》《火珠林》《增删卜易》），可在卦库搜索，解卦页按当前卦、用神、应期自动匹配 4 条依据。设置中新增 Tianwen 本地模型预设（Apache-2.0，1B，需自备 GGUF 与 llama.cpp，不内置权重）。

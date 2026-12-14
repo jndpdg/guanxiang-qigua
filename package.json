@@ -1,6 +1,6 @@
 {
   "name": "@local/qigua",
-  "version": "5.19.0",
+  "version": "5.20.0",
   "private": true,
   "type": "module",
   "description": "An offline-first I Ching workspace: six casting modes, 64-hexagram library, plain-language readings, timing, six-line chart, records, share cards, themes and local-only data.",

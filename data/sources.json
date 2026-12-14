@@ -42,6 +42,20 @@
     "note": "作者博客 https://woniu336.github.io/p/546/ 声明 CC BY-NC-SA 4.0。项目已按该许可全部内置 100 条并逐条标注来源；商业使用请联系作者。"
   },
   {
+    "name": "ROTl24/wenyao 古法规则库",
+    "use": "1263 条古法原文检索与解卦依据",
+    "license": "MIT（仓库）",
+    "url": "https://github.com/ROTl24/wenyao",
+    "note": "已内置 resources/corpus.json，来源为《易隐》《卜筮正宗》《易冒》《火珠林》《增删卜易》的公开文本整理；保留原始 id、title、source、location、text。"
+  },
+  {
+    "name": "Tianwen · MiniCPM5-1B",
+    "use": "可选本地白话解读模型",
+    "license": "Apache-2.0",
+    "url": "https://huggingface.co/build-small-hackathon/tianwen-minicpm5-1b",
+    "note": "1B LoRA 微调，58 条蒸馏样本，只负责白话叙述，不负责排盘与事实计算；可在 llama.cpp 本地运行，不内置权重。"
+  },
+  {
     "name": "qimister-code/liuyao-quanjie",
     "use": "六爻排盘引擎、64 卦/384 爻知识内容",
     "license": "代码 MIT；内容 CC BY-NC-SA 4.0",

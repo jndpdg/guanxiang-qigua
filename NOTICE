@@ -62,6 +62,13 @@ author's permission. See `LICENSE-CONTENT.md`.
 
 ## Other external references
 
+- [ROTl24/wenyao](https://github.com/ROTl24/wenyao): MIT licensed code; its
+  `resources/corpus.json` (1263 classical passages) is included as
+  `data/rules.json`. The upstream manifest lists 《易隐》《卜筮正宗》《易冒》
+  《火珠林》《增删卜易》 as sources. See `LICENSE` and the upstream
+  `resources/classics/NOTICE.md`.
+- [Tianwen · MiniCPM5-1B](https://huggingface.co/build-small-hackathon/tianwen-minicpm5-1b):
+  Apache-2.0 local fine-tune; only a settings preset is included, not weights.
 - [qimister-code/liuyao-quanjie](https://github.com/qimister-code/liuyao-quanjie):
   code MIT, content CC BY-NC-SA 4.0; referenced only, not copied.
 - [eamanc-lab/fortune-telling-skills](https://github.com/eamanc-lab/fortune-telling-skills):

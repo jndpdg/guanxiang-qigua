@@ -28,6 +28,7 @@ window.__ModuleLoader__.load({
     const VIDEO_RESOURCES = __VIDEOS__
     const NI_METHOD = __NI_METHOD__
     const SOURCES = __SOURCES__
+    const RULES = __RULES__
 
     function findRegion(name) {
       const normalize = value => String(value || '').replace(/[市省区县]/g, '').trim()
@@ -690,6 +691,11 @@ window.__ModuleLoader__.load({
         'library.qa': 'AI 问答库',
         'library.qaEmpty': '还没有缓存问答；在解卦页点“主动补充问答库”生成。',
         'library.qaCount': '共 {n} 条',
+        'library.rules': '古法规则库',
+        'library.rulesStats': '共 {n} 条 · 来自《易隐》《卜筮正宗》《易冒》《火珠林》《增删卜易》',
+        'library.rulesPlaceholder': '搜索用神、应期、旬空、月破、回头克…',
+        'library.rulesFound': '找到 {n} 条（最多显示 50 条）',
+        'library.rulesHint': '输入关键词搜索 1263 条古法原文；解卦页也会自动匹配 4 条作为依据。',
         'library.qaStats': '共 {n} 条 · 联网来源 {online} · 离线命中 {hits}',
         'library.quiz': '小测验',
         'library.quizStart': '出一道',
@@ -781,6 +787,9 @@ window.__ModuleLoader__.load({
         'settings.aiModel': '模型',
         'settings.aiKey': 'API Key',
         'settings.aiKeyHint': 'Key 只保存在本机 localStorage，仅发送到你填写的接口；不上传到本项目。',
+        'settings.localModel': '本地 Tianwen 模型（可选）',
+        'settings.localModelHint': 'Tianwen · MiniCPM5-1B 是 Apache-2.0 的本地微调模型，适合白话解释，不负责排盘与事实计算。先运行 llama-server -m tianwen-minicpm1b-q4_k_m.gguf --port 8888，并允许本页 CORS；再点下面预设。',
+        'settings.useTianwen': '使用 Tianwen 本地预设',
         'settings.search': '联网检索 API',
         'settings.searchHint': '可选：填写 SearXNG 等返回 JSON 的搜索接口，结果会显示在解卦页；留空则只用外链搜索。',
         'settings.searchEndpoint': '搜索接口',
@@ -799,6 +808,8 @@ window.__ModuleLoader__.load({
         'result.onlineSearchHint': '用当前卦名和问题去公开搜索案例与应验记录；结果由外部网站提供，需自行核对。',
         'result.searchBing': 'Bing',
         'result.searchBaidu': '百度',
+        'result.ruleBasis': '古法规则依据',
+        'result.ruleBasisHint': '从 1263 条公开古法规则中按当前卦、用神、应期等关键词检索；点击展开原文与出处。',
         'result.searchBilibili': 'B站',
         'result.searchZhihu': '知乎',
         'result.searchGithub': 'GitHub',
@@ -1254,6 +1265,11 @@ window.__ModuleLoader__.load({
         'library.qa': 'AI Q&A library',
         'library.qaEmpty': 'No cached Q&A yet; use “Build Q&A library” on the reading page.',
         'library.qaCount': '{n} entries',
+        'library.rules': 'Classical rule corpus',
+        'library.rulesStats': '{n} entries from Yiyin, Bushi Zhengzong, Yimao, Huozhulin, Zengshan Buyi',
+        'library.rulesPlaceholder': 'Search useful god, timing, void, month break, return clash…',
+        'library.rulesFound': '{n} matches (up to 50 shown)',
+        'library.rulesHint': 'Search 1263 classical passages; readings also auto-match 4 passages as evidence.',
         'library.qaStats': '{n} entries · online {online} · offline hits {hits}',
         'library.quiz': 'Quiz',
         'library.quizStart': 'Start',
@@ -1345,6 +1361,9 @@ window.__ModuleLoader__.load({
         'settings.aiModel': 'Model',
         'settings.aiKey': 'API key',
         'settings.aiKeyHint': 'The key stays in local storage and is sent only to the endpoint you enter; never to this project.',
+        'settings.localModel': 'Local Tianwen model (optional)',
+        'settings.localModelHint': 'Tianwen MiniCPM5-1B is an Apache-2.0 local fine-tune for plain-language reflection; it does not compute charts or facts. Run llama-server -m tianwen-minicpm1b-q4_k_m.gguf --port 8888 with CORS, then apply this preset.',
+        'settings.useTianwen': 'Use Tianwen local preset',
         'settings.search': 'Search API',
         'settings.searchHint': 'Optional: a JSON search endpoint such as SearXNG; results appear on the reading page. Empty uses external links only.',
         'settings.searchEndpoint': 'Search endpoint',
@@ -1363,6 +1382,8 @@ window.__ModuleLoader__.load({
         'result.onlineSearchHint': 'Search public cases and outcomes with this hexagram and question; external sites, verify yourself.',
         'result.searchBing': 'Bing',
         'result.searchBaidu': 'Baidu',
+        'result.ruleBasis': 'Classical rule basis',
+        'result.ruleBasisHint': 'Searches 1263 public classical rules by hexagram, useful god and timing terms; expand for text and source.',
         'result.searchBilibili': 'Bilibili',
         'result.searchZhihu': 'Zhihu',
         'result.searchGithub': 'GitHub',
@@ -1765,6 +1786,10 @@ window.__ModuleLoader__.load({
 .qg-followAnswer li{font-size:11px;line-height:1.7;color:var(--dsw-alias-label-secondary);margin:3px 0}
 .qg-followAdvice{margin:6px 0 0;font-size:11px;line-height:1.7;color:var(--dsw-alias-label-primary)}
 .qg-followAdvice b{color:var(--dsw-alias-brand-primary);margin-right:3px}
+.qg-ruleMeta{font-size:9.5px;color:var(--dsw-alias-label-secondary);margin:3px 0}
+.qg-ruleText{font-size:11px;line-height:1.75;color:var(--dsw-alias-label-primary);margin:3px 0}
+.qg-searchRow{display:flex;gap:6px;margin:6px 0 10px}
+.qg-searchRow .qg-input{flex:1}
 .qg-muted{color:var(--dsw-alias-label-secondary)}
 .qg-derivList{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
 .qg-derivList li{font-size:12px;line-height:1.7;color:var(--dsw-alias-label-secondary);

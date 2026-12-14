@@ -1314,6 +1314,27 @@
       ]
     }
 
+    function findRuleMatches(question, hexagram, category) {
+      const text = String(question || '')
+      const terms = [hexagram, category, '用神', '应期', '动爻', '旬空', '月破', '六冲', '三合', '伏神', '世应', '回头克']
+        .filter(Boolean)
+        .filter(term => term === hexagram || term === category || text.includes(term) || text.length < 8)
+      return RULES
+        .map(rule => {
+          let score = 0
+          const haystack = (rule.title || '') + ' ' + (rule.text || '')
+          terms.forEach(term => {
+            if ((rule.title || '').includes(term)) score += 3
+            if (haystack.includes(term)) score += 1
+          })
+          return { rule, score }
+        })
+        .filter(item => item.score >= 4)
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 4)
+        .map(item => item.rule)
+    }
+
     function buildSearchQueries(hexagram, changed, question, categoryKey) {
       const q = String(question || '').trim()
       return [...new Set([
@@ -1526,6 +1547,7 @@
       const [followUp, setFollowUp] = useState('')
       const [followUpAnswer, setFollowUpAnswer] = useState(null)
       const [qaStatus, setQaStatus] = useState('')
+      const [ruleQuery, setRuleQuery] = useState('')
       const [reminders, setReminders] = useState(readReminders)
       const [recordSearch, setRecordSearch] = useState('')
       const [recordFilter, setRecordFilter] = useState('all')
@@ -2738,6 +2760,7 @@
           view, interpretation, useGodPick: useGodFocus, timingList,
           corrections: matchingCorrections, category: categoryInfo, t,
         })
+        const ruleMatches = findRuleMatches(reading.question, primary.name, t(categoryInfo.key))
         const submitFollowUp = async text => {
           const question = String(text == null ? followUp : text).trim()
           if (!question) return
@@ -3891,6 +3914,16 @@
             ),
           ),
 
+          ruleMatches.length
+            ? section(16, t('result.ruleBasis'),
+              h('p', { className: 'qg-note' }, t('result.ruleBasisHint')),
+              ruleMatches.map(rule => h('details', { className: 'qg-sixDetails', key: rule.id },
+                h('summary', null, (rule.title || '未命名') + ' · ' + (rule.source || '')),
+                h('p', { className: 'qg-ruleMeta' }, (rule.location || '') + ' ' + (rule.source || '')),
+                h('p', { className: 'qg-ruleText' }, rule.text || ''),
+              )),
+            )
+            : null,
           h('p', { className: 'qg-disclaimer' }, t('result.disclaimer')),
         )
       }
@@ -4024,6 +4057,10 @@
         online: qaEntries.filter(entry => entry.source && entry.source !== '本地小 AI').length,
         hits: qaEntries.reduce((total, entry) => total + (entry.hits || 0), 0),
       }
+      const ruleQueryText = ruleQuery.trim()
+      const filteredRules = ruleQueryText
+        ? RULES.filter(rule => ((rule.title || '') + ' ' + (rule.text || '') + ' ' + (rule.source || '') + ' ' + (rule.location || '')).includes(ruleQueryText)).slice(0, 50)
+        : []
       const libraryPanel = h('section', { className: 'qg-pagePanel' },        h('div', { className: 'qg-pageHead' },
           h('div', null,
             h('h2', null, t('library.title')),
@@ -4159,6 +4196,27 @@
             h('a', { href: item.url, target: '_blank', rel: 'noreferrer' }, item.url),
           )),
         ),
+        h('div', { className: 'qg-pageHead qg-subHead' },
+          h('div', null, h('h2', null, t('library.rules')), h('p', null, tr(t, 'library.rulesStats', { n: RULES.length })))),
+        h('div', { className: 'qg-searchRow' },
+          h('input', {
+            className: 'qg-input',
+            type: 'search',
+            value: ruleQuery,
+            placeholder: t('library.rulesPlaceholder'),
+            onChange: event => setRuleQuery(event.target.value),
+          }),
+        ),
+        filteredRules.length
+          ? h('details', { className: 'qg-sixDetails', open: true },
+            h('summary', null, tr(t, 'library.rulesFound', { n: filteredRules.length })),
+            filteredRules.map(rule => h('div', { className: 'qg-correction', key: rule.id },
+              h('span', null, (rule.source || '') + ' · ' + (rule.location || '')),
+              h('p', null, rule.title || ''),
+              h('p', { className: 'qg-ruleText' }, (rule.text || '').slice(0, 500)),
+            )),
+          )
+          : h('p', { className: 'qg-note' }, t('library.rulesHint')),
         h('div', { className: 'qg-pageHead qg-subHead' },
           h('div', null, h('h2', null, t('library.qa')), h('p', null, tr(t, 'library.qaStats', qaStats)))),
         qaEntries.length
@@ -4801,6 +4859,20 @@
             }),
           ),
           h('p', { className: 'qg-muted' }, t('settings.aiKeyHint')),
+          h('h3', null, t('settings.localModel')),
+          h('p', { className: 'qg-muted' }, t('settings.localModelHint')),
+          h('div', { className: 'qg-actions' },
+            h('button', {
+              type: 'button',
+              className: 'qg-secondary',
+              onClick: () => setSettings(current => ({
+                ...current,
+                aiEndpoint: 'http://127.0.0.1:8888/v1',
+                aiModel: 'tianwen-minicpm5-1b',
+                aiKey: 'local',
+              })),
+            }, t('settings.useTianwen')),
+          ),
           h('h3', null, t('settings.search')),
           h('p', { className: 'qg-muted' }, t('settings.searchHint')),
           h('div', { className: 'qg-settingRow' },
