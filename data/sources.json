@@ -56,6 +56,62 @@
     "note": "1B LoRA 微调，58 条蒸馏样本，只负责白话叙述，不负责排盘与事实计算；可在 llama.cpp 本地运行，不内置权重。"
   },
   {
+    "name": "Sudo-Biao/Chinese-Metaphysics-Platform",
+    "use": "古典文本检索与引文溯源参考",
+    "license": "MIT",
+    "url": "https://github.com/Sudo-Biao/Chinese-Metaphysics-Platform",
+    "note": "四柱、紫微、奇门与整卷典籍引用参考；本项目未复制其代码，仅参考其“先计算、再解释、可溯源”的设计。"
+  },
+  {
+    "name": "HeiGeAi/HeiGe-SuanMing",
+    "use": "八字/紫微/梅花/六爻/奇门计算与方法论参考",
+    "license": "PolyForm Noncommercial 1.0（非商业）",
+    "url": "https://github.com/HeiGeAi/HeiGe-SuanMing",
+    "note": "441 项测试、4 个完整案例与古法引用；Noncommercial 许可，不复制进本项目，商用需作者授权。"
+  },
+  {
+    "name": "muyen/meihua-yishu",
+    "use": "梅花易数 AI Skill 参考",
+    "license": "Other / NOASSERTION（未明确）",
+    "url": "https://github.com/muyen/meihua-yishu",
+    "note": "220+ stars，面向 Claude/ChatGPT/Gemini/DeepSeek 的梅花易数技能；许可未明确，仅参考，不复制。"
+  },
+  {
+    "name": "tellang/yeji-iching",
+    "use": "64 卦韩文/中文参考数据",
+    "license": "MIT",
+    "url": "https://huggingface.co/datasets/tellang/yeji-iching",
+    "note": "64 卦卦名、卦象、卦辞、爻辞和现代解释；不是六爻案例库，未复制。"
+  },
+  {
+    "name": "Kaggle The Ask Yi I Ching (Chinese–English)",
+    "use": "中英对照易经文本参考",
+    "license": "需按 Kaggle 页面核对",
+    "url": "https://www.kaggle.com/datasets/manpoai/ask-yi-i-ching",
+    "note": "本项目英文卦爻辞使用 Ask Yi 译文（CC BY 4.0，署名见 NOTICE）；Kaggle 数据集本身仍建议核对许可。"
+  },
+  {
+    "name": "xichugeek/MysticAtlas",
+    "use": "易经引擎与古典语料参考",
+    "license": "MIT",
+    "url": "https://github.com/xichugeek/MysticAtlas",
+    "note": "较新的开源易经引擎/语料项目，仅参考，未复制。"
+  },
+  {
+    "name": "Sapientropic/AIppocampus",
+    "use": "卦象验证研究参考",
+    "license": "需核对仓库许可",
+    "url": "https://github.com/Sapientropic/AIppocampus/blob/main/docs/research/hexagram-validation/results_v1.md",
+    "note": "hexagram-validation 结果，属于研究与验证资料，不是案例库；仅参考。"
+  },
+  {
+    "name": "Kaggle IChingEnhancedDataSet",
+    "use": "64 卦/384 爻增强文本参考",
+    "license": "需按 Kaggle 页面核对",
+    "url": "https://www.kaggle.com/datasets/exponentlabs/ichingenhanceddataset",
+    "note": "偏经文文本，不是案例与应验数据；仅参考。"
+  },
+  {
     "name": "qimister-code/liuyao-quanjie",
     "use": "六爻排盘引擎、64 卦/384 爻知识内容",
     "license": "代码 MIT；内容 CC BY-NC-SA 4.0",

@@ -69,6 +69,22 @@ author's permission. See `LICENSE-CONTENT.md`.
   `resources/classics/NOTICE.md`.
 - [Tianwen · MiniCPM5-1B](https://huggingface.co/build-small-hackathon/tianwen-minicpm5-1b):
   Apache-2.0 local fine-tune; only a settings preset is included, not weights.
+- [Sudo-Biao/Chinese-Metaphysics-Platform](https://github.com/Sudo-Biao/Chinese-Metaphysics-Platform):
+  MIT; referenced for compute-first, citation-traceable design only.
+- [HeiGeAi/HeiGe-SuanMing](https://github.com/HeiGeAi/HeiGe-SuanMing):
+  PolyForm Noncommercial 1.0; referenced only, not copied.
+- [muyen/meihua-yishu](https://github.com/muyen/meihua-yishu):
+  licence not clear (NOASSERTION); referenced only.
+- [tellang/yeji-iching](https://huggingface.co/datasets/tellang/yeji-iching):
+  MIT; referenced only.
+- [xichugeek/MysticAtlas](https://github.com/xichugeek/MysticAtlas):
+  MIT; referenced only.
+- [Sapientropic/AIppocampus](https://github.com/Sapientropic/AIppocampus):
+  hexagram-validation research; referenced only.
+- [Kaggle Ask Yi I Ching](https://www.kaggle.com/datasets/manpoai/ask-yi-i-ching)
+  and [IChingEnhancedDataSet](https://www.kaggle.com/datasets/exponentlabs/ichingenhanceddataset):
+  referenced only; check the dataset page for licence.
+
 - [qimister-code/liuyao-quanjie](https://github.com/qimister-code/liuyao-quanjie):
   code MIT, content CC BY-NC-SA 4.0; referenced only, not copied.
 - [eamanc-lab/fortune-telling-skills](https://github.com/eamanc-lab/fortune-telling-skills):

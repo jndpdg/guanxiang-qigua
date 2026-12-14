@@ -38,6 +38,22 @@ node --check client.js
 
 `client.js` 是安装时实际运行的产物；修改 `src/client.template.js`、`src/part2.js` 或 `data/*.json` 后需重新构建并重装 bundle。离线版用 `qigua/standalone/entry.js` 打包同一份 `client.js`，再用 `standalone/template.html` 生成。
 
+## 参考项目
+
+本项目参考或使用了以下公开项目，详细署名与许可见 `NOTICE` 与“资料来源与许可”页：
+
+- `ROTl24/wenyao`（MIT）：古法规则库 1263 条、证据链与检索设计
+- `woniu336/liuyao`（作者声明 CC BY-NC-SA 4.0）：100 条《增删卜易》案例
+- `Sudo-Biao/Chinese-Metaphysics-Platform`（MIT）：计算先行、引文溯源设计
+- `HeiGeAi/HeiGe-SuanMing`（PolyForm Noncommercial 1.0）：测试与多术数方法论参考
+- `muyen/meihua-yishu`（许可未明）：梅花易数 skill 参考
+- `tellang/yeji-iching`（MIT）：64 卦多语言数据参考
+- `xichugeek/MysticAtlas`（MIT）：易经引擎与语料参考
+- `Tianwen · MiniCPM5-1B`（Apache-2.0）：可选本地白话模型
+- `Kaggle Ask Yi I Ching` 与 `iching-shifa`：英文/中文经文来源
+
+未复制许可不明确或非商业项目的代码与数据；`HeiGe-SuanMing`、`muyen/meihua-yishu` 仅作参考。
+
 ## 说明
 
 本应用依传统易理生成参考文字，仅供观象自省，不构成任何决策依据。
