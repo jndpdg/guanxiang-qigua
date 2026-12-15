@@ -2295,6 +2295,11 @@
       const updateEntry = useCallback((id, patch) => {        commitHistory(history.map(entry => (entry.id === id ? { ...entry, ...patch } : entry)))
       }, [history, commitHistory])
 
+      const markOutcome = useCallback((id, outcome) => {
+        updateEntry(id, { outcome, verified: outcome === 'hit' })
+        setReading(current => current && current.id === id ? { ...current, outcome, verified: outcome === 'hit' } : current)
+      }, [updateEntry])
+
       const changeDirection = useCallback(category => {
         setReading(current => current ? { ...current, category } : current)
         if (reading && history.some(entry => entry.id === reading.id)) {
@@ -3924,6 +3929,17 @@
               )),
             )
             : null,
+          section(17, t('result.verifyTitle'),
+            h('p', { className: 'qg-note' }, t('result.verifyHint')),
+            h('div', { className: 'qg-verifyRow' },
+              ['pending', 'hit', 'partial', 'miss'].map(id => h('button', {
+                type: 'button',
+                key: id,
+                className: 'qg-verifyBtn' + ((reading.outcome || 'pending') === id ? ' active ' + id : ''),
+                onClick: () => markOutcome(reading.id, id),
+              }, t('records.outcome' + id[0].toUpperCase() + id.slice(1)))),
+            ),
+          ),
           h('p', { className: 'qg-disclaimer' }, t('result.disclaimer')),
         )
       }
@@ -4286,17 +4302,14 @@
             h('p', { className: 'qg-caseOutcome' }, h('b', null, '验：'), item.outcome),
             h('p', { className: 'qg-caseLesson' }, h('b', null, '法：'), item.lesson),
             item.source === '我的卦例'
-              ? h('div', { className: 'qg-outcomeRow' },
-                h('select', {
-                  className: 'qg-select qg-outcomeSelect',
-                  value: ['hit', 'partial', 'miss'].includes(item.outcome) ? item.outcome : 'pending',
-                  'aria-label': t('library.userCaseOutcome'),
-                  onChange: event => setUserCases(previous => previous.map(entry =>
-                    entry.id === item.id ? { ...entry, outcome: event.target.value } : entry)),
-                },
-                  ['pending', 'hit', 'partial', 'miss'].map(id =>
-                    h('option', { key: id, value: id }, t('records.outcome' + id[0].toUpperCase() + id.slice(1)))),
-                ),
+              ? h('div', { className: 'qg-verifyRow' },
+                ['pending', 'hit', 'partial', 'miss'].map(id => h('button', {
+                  type: 'button',
+                  key: id,
+                  className: 'qg-verifyBtn' + ((['hit', 'partial', 'miss'].includes(item.outcome) ? item.outcome : 'pending') === id ? ' active ' + id : ''),
+                  onClick: () => setUserCases(previous => previous.map(entry =>
+                    entry.id === item.id ? { ...entry, outcome: id } : entry)),
+                }, t('records.outcome' + id[0].toUpperCase() + id.slice(1)))),
               )
               : null,
             h('div', { className: 'qg-caseTags' },
@@ -4586,14 +4599,15 @@
                 ),
               ),
               h('div', { className: 'qg-outcomeRow' },
-                h('select', {
-                  className: 'qg-select qg-outcomeSelect',
-                  value: entry.outcome || 'pending',
-                  'aria-label': t('records.outcome'),
-                  onChange: event => updateEntry(entry.id, { outcome: event.target.value, verified: event.target.value === 'hit' }),
-                },
-                  ['pending', 'hit', 'partial', 'miss'].map(id =>
-                    h('option', { key: id, value: id }, t('records.outcome' + id[0].toUpperCase() + id.slice(1)))),
+                h('div', { className: 'qg-verifyRow' },
+                  h('span', { className: 'qg-verifyLabel' }, t('records.verifyLabel')),
+                  ['pending', 'hit', 'partial', 'miss'].map(id => h('button', {
+                    type: 'button',
+                    key: id,
+                    className: 'qg-verifyBtn' + ((entry.outcome || 'pending') === id ? ' active ' + id : ''),
+                    'aria-pressed': (entry.outcome || 'pending') === id,
+                    onClick: () => updateEntry(entry.id, { outcome: id, verified: id === 'hit' }),
+                  }, t('records.outcome' + id[0].toUpperCase() + id.slice(1)))),
                 ),
                 h('input', {
                   className: 'qg-input qg-outcomeDate',

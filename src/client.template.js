@@ -808,6 +808,10 @@ window.__ModuleLoader__.load({
         'result.onlineSearchHint': '用当前卦名和问题去公开搜索案例与应验记录；结果由外部网站提供，需自行核对。',
         'result.searchBing': 'Bing',
         'result.searchBaidu': '百度',
+        'result.verifyTitle': '这次预测应验了吗？',
+        'result.verifyHint': '每个卦都有独立的结果按钮：待验证 / 应验 / 部分应 / 未应。点一下立刻保存，之后可随时改。',
+        'result.viewRecords': '查看全部记录',
+        'records.verifyLabel': '是否应验',
         'result.ruleBasis': '古法规则依据',
         'result.ruleBasisHint': '从 1263 条公开古法规则中按当前卦、用神、应期等关键词检索；点击展开原文与出处。',
         'result.searchBilibili': 'B站',
@@ -1385,6 +1389,10 @@ window.__ModuleLoader__.load({
         'result.ruleBasis': 'Classical rule basis',
         'result.ruleBasisHint': 'Searches 1263 public classical rules by hexagram, useful god and timing terms; expand for text and source.',
         'result.searchBilibili': 'Bilibili',
+        'result.verifyTitle': 'Did this prediction come true?',
+        'result.verifyHint': 'Every reading has independent buttons: pending / hit / partial / miss. Click to save instantly; change later anytime.',
+        'result.viewRecords': 'View all records',
+        'records.verifyLabel': 'Outcome',
         'result.searchZhihu': 'Zhihu',
         'result.searchGithub': 'GitHub',
         'result.searchWikisource': 'Wikisource',
@@ -1927,6 +1935,17 @@ window.__ModuleLoader__.load({
 .qg-recordStats{margin:6px 0 10px;font-size:11px;color:var(--dsw-alias-label-secondary)}
 .qg-recordList{display:flex;flex-direction:column;gap:8px}
 .qg-outcomeRow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px}
+.qg-verifyRow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:6px 0}
+.qg-verifyLabel{font-size:11px;font-weight:600;color:var(--dsw-alias-label-primary);margin-right:2px}
+.qg-verifyBtn{appearance:none;border:1px solid var(--dsw-alias-border-l1);background:var(--dsw-alias-bg-layer-1);
+  color:var(--dsw-alias-label-primary);border-radius:999px;padding:6px 13px;font:inherit;font-size:12px;
+  font-weight:600;cursor:pointer;line-height:1.2}
+.qg-verifyBtn:hover{border-color:var(--dsw-alias-brand-primary);color:var(--dsw-alias-brand-primary)}
+.qg-verifyBtn.active.hit{background:#2e7d32;border-color:#2e7d32;color:#fff}
+.qg-verifyBtn.active.partial{background:#b26a00;border-color:#b26a00;color:#fff}
+.qg-verifyBtn.active.miss{background:#b3261e;border-color:#b3261e;color:#fff}
+.qg-verifyBtn.active.pending{border-color:var(--dsw-alias-brand-primary);color:var(--dsw-alias-brand-primary);
+  background:color-mix(in srgb,var(--dsw-alias-brand-primary) 10%,transparent)}
 .qg-outcomeSelect{width:auto;min-width:86px;font-size:10.5px;padding:4px 6px}
 .qg-outcomeDate{width:128px;font-size:10.5px;padding:4px 6px}
 .qg-overdue{font-size:9px;padding:1px 6px;border-radius:999px;border:1px solid color-mix(in srgb,var(--dsw-alias-warning,#b8860b) 45%,transparent);
