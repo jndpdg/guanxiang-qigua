@@ -3339,6 +3339,18 @@
             )),
           ),
 
+          section(17, t('result.verifyTitle'),
+            h('p', { className: 'qg-note' }, t('result.verifyHint')),
+            h('div', { className: 'qg-verifyRow' },
+              ['pending', 'hit', 'partial', 'miss'].map(id => h('button', {
+                type: 'button',
+                key: id,
+                className: 'qg-verifyBtn' + ((reading.outcome || 'pending') === id ? ' active ' + id : ''),
+                onClick: () => markOutcome(reading.id, id),
+              }, t('records.outcome' + id[0].toUpperCase() + id.slice(1)))),
+            ),
+          ),
+
           section(1, t('result.reading'),
             h('p', { className: 'qg-readingLead' },
               h('b', null, interpretation.primary.key),
@@ -3929,17 +3941,6 @@
               )),
             )
             : null,
-          section(17, t('result.verifyTitle'),
-            h('p', { className: 'qg-note' }, t('result.verifyHint')),
-            h('div', { className: 'qg-verifyRow' },
-              ['pending', 'hit', 'partial', 'miss'].map(id => h('button', {
-                type: 'button',
-                key: id,
-                className: 'qg-verifyBtn' + ((reading.outcome || 'pending') === id ? ' active ' + id : ''),
-                onClick: () => markOutcome(reading.id, id),
-              }, t('records.outcome' + id[0].toUpperCase() + id.slice(1)))),
-            ),
-          ),
           h('p', { className: 'qg-disclaimer' }, t('result.disclaimer')),
         )
       }

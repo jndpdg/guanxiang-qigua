@@ -4245,6 +4245,8 @@ window.__ModuleLoader__.load({
 .qg-verifyBtn.active.miss{background:#b3261e;border-color:#b3261e;color:#fff}
 .qg-verifyBtn.active.pending{border-color:var(--dsw-alias-brand-primary);color:var(--dsw-alias-brand-primary);
   background:color-mix(in srgb,var(--dsw-alias-brand-primary) 10%,transparent)}
+.qg-section[data-section="17"]{border:2px solid var(--dsw-alias-brand-primary);
+  background:color-mix(in srgb,var(--dsw-alias-brand-primary) 6%,transparent);border-radius:12px;padding:11px 12px;margin-top:10px}
 .qg-outcomeSelect{width:auto;min-width:86px;font-size:10.5px;padding:4px 6px}
 .qg-outcomeDate{width:128px;font-size:10.5px;padding:4px 6px}
 .qg-overdue{font-size:9px;padding:1px 6px;border-radius:999px;border:1px solid color-mix(in srgb,var(--dsw-alias-warning,#b8860b) 45%,transparent);
@@ -7985,6 +7987,18 @@ window.__ModuleLoader__.load({
             )),
           ),
 
+          section(17, t('result.verifyTitle'),
+            h('p', { className: 'qg-note' }, t('result.verifyHint')),
+            h('div', { className: 'qg-verifyRow' },
+              ['pending', 'hit', 'partial', 'miss'].map(id => h('button', {
+                type: 'button',
+                key: id,
+                className: 'qg-verifyBtn' + ((reading.outcome || 'pending') === id ? ' active ' + id : ''),
+                onClick: () => markOutcome(reading.id, id),
+              }, t('records.outcome' + id[0].toUpperCase() + id.slice(1)))),
+            ),
+          ),
+
           section(1, t('result.reading'),
             h('p', { className: 'qg-readingLead' },
               h('b', null, interpretation.primary.key),
@@ -8575,17 +8589,6 @@ window.__ModuleLoader__.load({
               )),
             )
             : null,
-          section(17, t('result.verifyTitle'),
-            h('p', { className: 'qg-note' }, t('result.verifyHint')),
-            h('div', { className: 'qg-verifyRow' },
-              ['pending', 'hit', 'partial', 'miss'].map(id => h('button', {
-                type: 'button',
-                key: id,
-                className: 'qg-verifyBtn' + ((reading.outcome || 'pending') === id ? ' active ' + id : ''),
-                onClick: () => markOutcome(reading.id, id),
-              }, t('records.outcome' + id[0].toUpperCase() + id.slice(1)))),
-            ),
-          ),
           h('p', { className: 'qg-disclaimer' }, t('result.disclaimer')),
         )
       }
