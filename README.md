@@ -51,6 +51,7 @@ node --check client.js
 - `xichugeek/MysticAtlas`（MIT）：易经引擎与语料参考
 - `Tianwen · MiniCPM5-1B`（Apache-2.0）：可选本地白话模型
 - `Kaggle Ask Yi I Ching` 与 `iching-shifa`：英文/中文经文来源
+- 野生你盘叔的命学开源技能（盘叔盲派八字、徐子平 BOT、梁湘润八字、陆氏八字分析、七大命学经典、命学真典、三命通会、神峰通考、盘叔定时辰、盘叔合婚、盘叔解梦、天命之城、字有乾坤、八字成象等）：仅列入参考来源；MIT 项目标注 MIT，许可未声明/未确认的项目不复制
 
 未复制许可不明确或非商业项目的代码与数据；`HeiGe-SuanMing`、`muyen/meihua-yishu` 仅作参考。
 

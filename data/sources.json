@@ -131,5 +131,152 @@
     "license": "需核对 Zenodo 记录",
     "url": "https://zenodo.org/records/23971953",
     "note": "偏经文数据，不是六爻案例库。"
+  },
+  {
+    "name": "盘叔命学 · 盘叔盲派八字",
+    "use": "八字盲派断法、十神、格局；v1.91",
+    "license": "MIT（GitHub API 已验证）",
+    "url": "https://github.com/watchkd/panshu-mangpai-skillpack",
+    "note": "MIT；本项目未内置，仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 徐子平 BOT",
+    "use": "八字批命、大运流年、古籍证据分级",
+    "license": "MIT（GitHub API 已验证）",
+    "url": "https://github.com/watchkd/xuziping-bot",
+    "note": "MIT；本项目未内置，仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 梁湘润八字",
+    "use": "梁湘润体系、格局与喜忌、证据链",
+    "license": "Others / NOASSERTION（需核对）",
+    "url": "https://github.com/watchkd/liangxiangrun-bazi",
+    "note": "许可未标准化；本项目未内置，仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 陆氏八字分析",
+    "use": "陆氏八字分析、格局与取用",
+    "license": "未声明 License",
+    "url": "https://github.com/watchkd/lsbazifenxi",
+    "note": "未声明许可；仅列入参考，不复制。"
+  },
+  {
+    "name": "盘叔命学 · 子平真诠",
+    "use": "子平真诠古籍技能包",
+    "license": "需核对",
+    "url": "https://atomgit.com/jyjy2025/ziping-zhenquan-bazi-skillpack",
+    "note": "未确认许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 渊海子平",
+    "use": "渊海子平古籍技能包",
+    "license": "需核对",
+    "url": "https://atomgit.com/jyjy2025/yuanhai-shiping",
+    "note": "未确认许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 三命通会（合集）",
+    "use": "三命通会古籍技能包",
+    "license": "需核对",
+    "url": "https://atomgit.com/jyjy2025/sanmingtonghui-bazi-skillpack",
+    "note": "未确认许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 滴天髓阐微",
+    "use": "滴天髓阐微古籍技能包",
+    "license": "需核对",
+    "url": "https://atomgit.com/jyjy2025/ditiansui-skillpack",
+    "note": "未确认许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 神峰通考（合集）",
+    "use": "神峰通考古籍技能包",
+    "license": "需核对",
+    "url": "https://atomgit.com/jyjy2025/shenfeng-tongkao",
+    "note": "未确认许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 命理约言",
+    "use": "命理约言古籍技能包",
+    "license": "需核对",
+    "url": "https://atomgit.com/jyjy2025/mingli-yueyan-skillpack",
+    "note": "未确认许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 五行精纪",
+    "use": "五行精纪注释与禄命法",
+    "license": "未声明 License",
+    "url": "https://github.com/watchkd/wuxing-jingji-zhushi-skillpack",
+    "note": "未声明许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 命学真典",
+    "use": "把古籍/讲义蒸馏成 AI Skill 的母技能",
+    "license": "Others / NOASSERTION（需核对）",
+    "url": "https://github.com/watchkd/mingxue-zhendian",
+    "note": "仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 三命通会（技能）",
+    "use": "三命通会技能包",
+    "license": "未声明 License",
+    "url": "https://github.com/watchkd/panshu-sanmingtonghui-skill",
+    "note": "未声明许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 盘叔定时辰",
+    "use": "根据出生信息校正时辰",
+    "license": "需核对",
+    "url": "https://atomgit.com/jyjy2025/Pstime",
+    "note": "未确认许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 盘叔合婚",
+    "use": "双盘并排合婚书",
+    "license": "未声明 License",
+    "url": "https://github.com/watchkd/pshehun",
+    "note": "未声明许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 谁是 A9 大佬",
+    "use": "专题应用技能包",
+    "license": "需核对",
+    "url": "https://atomgit.com/jyjy2025/WSA9BOSS",
+    "note": "未确认许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 盘叔解梦",
+    "use": "有据的解梦专家",
+    "license": "MIT（GitHub API 已验证）",
+    "url": "https://github.com/watchkd/psjiemeng",
+    "note": "MIT；本项目未内置，仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 天命之城",
+    "use": "八字择城技能包",
+    "license": "MIT（GitHub API 已验证）",
+    "url": "https://github.com/watchkd/tianming-zhicheng-skillpack",
+    "note": "MIT；本项目未内置，仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 字有乾坤",
+    "use": "测字断卦：512 条断卦诗、64 类×8 百位",
+    "license": "Others（AtomGit 页面显示，需核对）",
+    "url": "https://gitcode.com/jyjy2025/ziyouqiankun",
+    "note": "最贴近本项目的六爻/测字模块；因许可未确认，仅列入参考，未复制 512 条诗。"
+  },
+  {
+    "name": "盘叔命学 · 八字成象",
+    "use": "八字成象技能包",
+    "license": "未声明 License",
+    "url": "https://github.com/watchkd/psbzcx",
+    "note": "未声明许可；仅列入参考。"
+  },
+  {
+    "name": "盘叔命学 · 子平命库",
+    "use": "腾讯 ima「子平命库」小程序，15980 条命批",
+    "license": "平台内容，许可需核对",
+    "url": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AFima%20%E5%AD%90%E5%B9%B3%E5%91%BD%E5%BA%93",
+    "note": "不是 GitHub 仓库；仅列出处，不复制。"
   }
 ]

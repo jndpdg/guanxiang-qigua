@@ -85,6 +85,8 @@ author's permission. See `LICENSE-CONTENT.md`.
   and [IChingEnhancedDataSet](https://www.kaggle.com/datasets/exponentlabs/ichingenhanceddataset):
   referenced only; check the dataset page for licence.
 
+- 野生你盘叔（watchkd / jyjy2025）的命学开源技能：盘叔盲派八字、徐子平 BOT、梁湘润八字、陆氏八字分析、七大命学经典、命学真典、三命通会、神峰通考、盘叔定时辰、盘叔合婚、盘叔解梦、天命之城、字有乾坤、八字成象等。仅列入参考，不复制代码与数据；MIT 的（如 xuziping-bot、panshu-mangpai-skillpack、psjiemeng、tianming-zhicheng-skillpack）保留原许可，其余需向作者核对。完整链接见应用“资料来源与许可”页。
+
 - [qimister-code/liuyao-quanjie](https://github.com/qimister-code/liuyao-quanjie):
   code MIT, content CC BY-NC-SA 4.0; referenced only, not copied.
 - [eamanc-lab/fortune-telling-skills](https://github.com/eamanc-lab/fortune-telling-skills):
