@@ -29,6 +29,8 @@ window.__ModuleLoader__.load({
     const NI_METHOD = __NI_METHOD__
     const SOURCES = __SOURCES__
     const RULES = __RULES__
+    const CEZI_POEMS = __CEZI_POEMS__
+    const CEZI_TABLE = __CEZI_TABLE__
 
     function findRegion(name) {
       const normalize = value => String(value || '').replace(/[市省区县]/g, '').trim()
@@ -501,6 +503,19 @@ window.__ModuleLoader__.load({
         'result.use': '用卦',
         'result.changedUse': '变用',
         'nav.cast': '起卦',
+        'nav.cezi': '测字',
+        'cezi.title': '字有乾坤 · 测字断卦',
+        'cezi.intro': '野生你盘叔的测字技能（作者声明免费开源；自撰部分 CC BY-NC-SA 4.0）。取一字笔画定百位数，事类定密钥，查表得 512 条断卦诗。',
+        'cezi.char': '所测之字（一字）',
+        'cezi.item': '所问之事（64 类）',
+        'cezi.position': '字落纸上的位置（外应，可选）',
+        'cezi.positionNone': '不报',
+        'cezi.positionTop': '偏上', 'cezi.positionMid': '居中', 'cezi.positionBottom': '偏下',
+        'cezi.size': '字的大小（外应，可选）',
+        'cezi.sizeNone': '不报', 'cezi.sizeBig': '大', 'cezi.sizeSmall': '小',
+        'cezi.run': '起一笺',
+        'cezi.error': '请输入一个在笔画表中的汉字',
+        'cezi.result': '测字笺',
         'nav.library': '卦库',
         'nav.records': '记录',
         'nav.settings': '设置',
@@ -1079,6 +1094,19 @@ window.__ModuleLoader__.load({
         'result.use': 'Use',
         'result.changedUse': 'Changed use',
         'nav.cast': 'Cast',
+        'nav.cezi': 'Word oracle',
+        'cezi.title': 'Zi You Qian Kun · Character divination',
+        'cezi.intro': 'A 512-poem divination lookup by 野生你盘叔 (declared free and open; self-written parts CC BY-NC-SA 4.0). Stroke count gives one digit, question type gives the key, the table gives a code.',
+        'cezi.char': 'Your single character',
+        'cezi.item': 'Question type (64)',
+        'cezi.position': 'Position on the page (optional)',
+        'cezi.positionNone': 'Not reported',
+        'cezi.positionTop': 'Top', 'cezi.positionMid': 'Centre', 'cezi.positionBottom': 'Bottom',
+        'cezi.size': 'Character size (optional)',
+        'cezi.sizeNone': 'Not reported', 'cezi.sizeBig': 'Large', 'cezi.sizeSmall': 'Small',
+        'cezi.run': 'Draw the slip',
+        'cezi.error': 'Enter one Chinese character found in the stroke table.',
+        'cezi.result': 'Character slip',
         'nav.library': 'Library',
         'nav.records': 'Records',
         'nav.settings': 'Settings',
@@ -1798,6 +1826,14 @@ window.__ModuleLoader__.load({
 .qg-ruleText{font-size:11px;line-height:1.75;color:var(--dsw-alias-label-primary);margin:3px 0}
 .qg-searchRow{display:flex;gap:6px;margin:6px 0 10px}
 .qg-searchRow .qg-input{flex:1}
+.qg-ceziForm{max-width:560px}
+.qg-ceziCharInput{font-size:24px;text-align:center;font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif}
+.qg-ceziRun{font-size:14px;padding:8px 18px}
+.qg-ceziSlip{max-width:560px;margin-top:12px;text-align:center}
+.qg-ceziChar{font-size:64px;line-height:1.2;font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  color:var(--dsw-alias-brand-primary)}
+.qg-ceziPoem{font-size:14px;line-height:1.9;font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;margin:3px 0}
+.qg-ceziMeta{font-size:10.5px;color:var(--dsw-alias-label-secondary);line-height:1.6;margin:6px 0}
 .qg-muted{color:var(--dsw-alias-label-secondary)}
 .qg-derivList{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
 .qg-derivList li{font-size:12px;line-height:1.7;color:var(--dsw-alias-label-secondary);

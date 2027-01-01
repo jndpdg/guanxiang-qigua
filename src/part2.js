@@ -1548,6 +1548,11 @@
       const [followUpAnswer, setFollowUpAnswer] = useState(null)
       const [qaStatus, setQaStatus] = useState('')
       const [ruleQuery, setRuleQuery] = useState('')
+      const [ceziChar, setCeziChar] = useState('')
+      const [ceziItem, setCeziItem] = useState('31')
+      const [ceziPosition, setCeziPosition] = useState('')
+      const [ceziSize, setCeziSize] = useState('')
+      const [ceziResult, setCeziResult] = useState(null)
       const [reminders, setReminders] = useState(readReminders)
       const [recordSearch, setRecordSearch] = useState('')
       const [recordFilter, setRecordFilter] = useState('all')
@@ -2299,6 +2304,28 @@
         updateEntry(id, { outcome, verified: outcome === 'hit' })
         setReading(current => current && current.id === id ? { ...current, outcome, verified: outcome === 'hit' } : current)
       }, [updateEntry])
+
+      const runCezi = useCallback(() => {
+        const char = [...ceziChar.trim()][0] || ''
+        const strokes = STROKES[char]
+        const row = CEZI_TABLE.find(item => item.key === ceziItem) || CEZI_TABLE[0]
+        if (!char || !strokes) {
+          setCeziResult({ error: t('cezi.error') })
+          return
+        }
+        const hundreds = strokes <= 8 ? strokes : (strokes % 8 === 0 ? 8 : strokes % 8)
+        const code = row.codes[hundreds - 1]
+        const entry = CEZI_POEMS.find(item => item.code === code)
+        if (!entry) {
+          setCeziResult({ error: t('cezi.error') })
+          return
+        }
+        setCeziResult({
+          char, strokes, hundreds, key: row.key, item: row.item, code,
+          gua: entry.gua, poem: entry.poem, note: entry.note || '',
+          position: ceziPosition, size: ceziSize,
+        })
+      }, [ceziChar, ceziItem, ceziPosition, ceziSize, t])
 
       const changeDirection = useCallback(category => {
         setReading(current => current ? { ...current, category } : current)
@@ -4078,6 +4105,57 @@
       const filteredRules = ruleQueryText
         ? RULES.filter(rule => ((rule.title || '') + ' ' + (rule.text || '') + ' ' + (rule.source || '') + ' ' + (rule.location || '')).includes(ruleQueryText)).slice(0, 50)
         : []
+      const ceziPanel = h('section', { className: 'qg-pagePanel qg-ceziPanel' },
+        h('div', { className: 'qg-pageHead' },
+          h('div', null, h('h2', null, t('cezi.title')), h('p', null, t('cezi.intro'))),
+        ),
+        h('div', { className: 'qg-card qg-ceziForm' },
+          h('div', { className: 'qg-field' },
+            h('div', { className: 'qg-label' }, h('b', null, t('cezi.char'))),
+            h('input', {
+              className: 'qg-input qg-ceziCharInput', type: 'text', maxLength: 1, value: ceziChar,
+              onChange: event => setCeziChar(event.target.value),
+            }),
+          ),
+          h('div', { className: 'qg-field' },
+            h('div', { className: 'qg-label' }, h('b', null, t('cezi.item'))),
+            h('select', { className: 'qg-select', value: ceziItem, onChange: event => setCeziItem(event.target.value) },
+              CEZI_TABLE.map(row => h('option', { key: row.key, value: row.key }, row.key + ' · ' + row.item))),
+          ),
+          h('div', { className: 'qg-field' },
+            h('div', { className: 'qg-label' }, h('b', null, t('cezi.position'))),
+            h('select', { className: 'qg-select', value: ceziPosition, onChange: event => setCeziPosition(event.target.value) },
+              ['', 'top', 'mid', 'bottom'].map(value => h('option', { key: value, value },
+                value ? t('cezi.position' + value[0].toUpperCase() + value.slice(1)) : t('cezi.positionNone')))),
+          ),
+          h('div', { className: 'qg-field' },
+            h('div', { className: 'qg-label' }, h('b', null, t('cezi.size'))),
+            h('select', { className: 'qg-select', value: ceziSize, onChange: event => setCeziSize(event.target.value) },
+              ['', 'big', 'small'].map(value => h('option', { key: value, value },
+                value ? t('cezi.size' + value[0].toUpperCase() + value.slice(1)) : t('cezi.sizeNone')))),
+          ),
+          h('div', { className: 'qg-actions' },
+            h('button', { type: 'button', className: 'qg-primary qg-ceziRun', onClick: runCezi }, t('cezi.run')),
+          ),
+        ),
+        ceziResult
+          ? ceziResult.error
+            ? h('p', { className: 'qg-error' }, ceziResult.error)
+            : h('div', { className: 'qg-card qg-ceziSlip' },
+              h('div', { className: 'qg-ceziChar' }, ceziResult.char),
+              h('h3', null, ceziResult.gua + ' · ' + ceziResult.item),
+              ceziResult.poem.map((line, index) => h('p', { key: index, className: 'qg-ceziPoem' }, line)),
+              h('p', { className: 'qg-note' }, ceziResult.note || ''),
+              h('p', { className: 'qg-ceziMeta' },
+                '笔画 ' + ceziResult.strokes + ' → 百位数 ' + ceziResult.hundreds + '；密钥 ' + ceziResult.key + ' → 条文 ' + ceziResult.code +
+                (ceziResult.position ? '；位置：' + t('cezi.position' + ceziResult.position[0].toUpperCase() + ceziResult.position.slice(1)) : '') +
+                (ceziResult.size ? '；大小：' + t('cezi.size' + ceziResult.size[0].toUpperCase() + ceziResult.size.slice(1)) : ''),
+              ),
+              h('p', { className: 'qg-note' }, '外应只取真实所见；作者声明免费开源，自撰部分 CC BY-NC-SA 4.0，底本条文归原作者。'),
+              h('a', { href: 'https://gitcode.com/jyjy2025/ziyouqiankun', target: '_blank', rel: 'noreferrer' }, '字有乾坤 v4.2.0 · 野生你盘叔'),
+            )
+          : null,
+      )
       const libraryPanel = h('section', { className: 'qg-pagePanel' },        h('div', { className: 'qg-pageHead' },
           h('div', null,
             h('h2', null, t('library.title')),
@@ -4997,7 +5075,7 @@
           ),
 
           h('nav', { className: 'qg-nav', 'aria-label': t('panel.title') },
-            [['cast', 'nav.cast'], ['library', 'nav.library'], ['records', 'nav.records'], ['settings', 'nav.settings']].map(([id, key]) =>
+            [['cast', 'nav.cast'], ['cezi', 'nav.cezi'], ['library', 'nav.library'], ['records', 'nav.records'], ['settings', 'nav.settings']].map(([id, key]) =>
               h('button', {
                 key: id,
                 type: 'button',
@@ -5180,7 +5258,7 @@
             ),
 
             h('section', { className: 'qg-result', ref: resultRef, 'aria-live': 'polite', tabIndex: -1 }, result),
-          ) : page === 'library' ? libraryPanel : page === 'records' ? recordsPanel : settingsPanel,
+          ) : page === 'cezi' ? ceziPanel : page === 'library' ? libraryPanel : page === 'records' ? recordsPanel : settingsPanel,
 
           qrOpen ? h('div', { className: 'qg-modal', role: 'dialog', 'aria-modal': 'true', 'aria-label': t('qr.title') },
             h('div', { className: 'qg-modalCard' },
