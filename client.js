@@ -3006,6 +3006,8 @@ window.__ModuleLoader__.load({
         'library.qaEmpty': '还没有缓存问答；在解卦页点“主动补充问答库”生成。',
         'library.qaCount': '共 {n} 条',
         'library.rules': '古法规则库',
+        'library.panshu': '盘叔命学开源技能库',
+        'library.panshuCount': '共 {n} 项 · 野生你盘叔（作者视频声明全部免费开源；MIT 已核对，其余以原仓库为准）',
         'library.rulesStats': '共 {n} 条 · 来自《易隐》《卜筮正宗》《易冒》《火珠林》《增删卜易》',
         'library.rulesPlaceholder': '搜索用神、应期、旬空、月破、回头克…',
         'library.rulesFound': '找到 {n} 条（最多显示 50 条）',
@@ -3597,6 +3599,8 @@ window.__ModuleLoader__.load({
         'library.qaEmpty': 'No cached Q&A yet; use “Build Q&A library” on the reading page.',
         'library.qaCount': '{n} entries',
         'library.rules': 'Classical rule corpus',
+        'library.panshu': 'Panshu open-source destiny skills',
+        'library.panshuCount': '{n} entries by 野生你盘叔 (author declares all free/open; MIT verified where noted; others follow upstream)',
         'library.rulesStats': '{n} entries from Yiyin, Bushi Zhengzong, Yimao, Huozhulin, Zengshan Buyi',
         'library.rulesPlaceholder': 'Search useful god, timing, void, month break, return clash…',
         'library.rulesFound': '{n} matches (up to 50 shown)',
@@ -8785,6 +8789,7 @@ window.__ModuleLoader__.load({
         online: qaEntries.filter(entry => entry.source && entry.source !== '本地小 AI').length,
         hits: qaEntries.reduce((total, entry) => total + (entry.hits || 0), 0),
       }
+      const panshuSources = SOURCES.filter(item => (item.name || '').startsWith('盘叔命学 ·'))
       const ruleQueryText = ruleQuery.trim()
       const filteredRules = ruleQueryText
         ? RULES.filter(rule => ((rule.title || '') + ' ' + (rule.text || '') + ' ' + (rule.source || '') + ' ' + (rule.location || '')).includes(ruleQueryText)).slice(0, 50)
@@ -8971,6 +8976,16 @@ window.__ModuleLoader__.load({
               h('strong', null, item.name),
               h('span', null, item.license),
             ),
+            h('p', null, item.use + ' · ' + item.note),
+            h('a', { href: item.url, target: '_blank', rel: 'noreferrer' }, item.url),
+          )),
+        ),
+        h('div', { className: 'qg-pageHead qg-subHead' },
+          h('div', null, h('h2', null, t('library.panshu')), h('p', null, tr(t, 'library.panshuCount', { n: panshuSources.length })))),
+        h('details', { className: 'qg-sixDetails' },
+          h('summary', null, t('library.panshu') + '（' + panshuSources.length + '）'),
+          panshuSources.map(item => h('div', { className: 'qg-source', key: item.name },
+            h('div', { className: 'qg-sourceHead' }, h('strong', null, item.name), h('span', null, item.license)),
             h('p', null, item.use + ' · ' + item.note),
             h('a', { href: item.url, target: '_blank', rel: 'noreferrer' }, item.url),
           )),

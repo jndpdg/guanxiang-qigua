@@ -4101,6 +4101,7 @@
         online: qaEntries.filter(entry => entry.source && entry.source !== '本地小 AI').length,
         hits: qaEntries.reduce((total, entry) => total + (entry.hits || 0), 0),
       }
+      const panshuSources = SOURCES.filter(item => (item.name || '').startsWith('盘叔命学 ·'))
       const ruleQueryText = ruleQuery.trim()
       const filteredRules = ruleQueryText
         ? RULES.filter(rule => ((rule.title || '') + ' ' + (rule.text || '') + ' ' + (rule.source || '') + ' ' + (rule.location || '')).includes(ruleQueryText)).slice(0, 50)
@@ -4287,6 +4288,16 @@
               h('strong', null, item.name),
               h('span', null, item.license),
             ),
+            h('p', null, item.use + ' · ' + item.note),
+            h('a', { href: item.url, target: '_blank', rel: 'noreferrer' }, item.url),
+          )),
+        ),
+        h('div', { className: 'qg-pageHead qg-subHead' },
+          h('div', null, h('h2', null, t('library.panshu')), h('p', null, tr(t, 'library.panshuCount', { n: panshuSources.length })))),
+        h('details', { className: 'qg-sixDetails' },
+          h('summary', null, t('library.panshu') + '（' + panshuSources.length + '）'),
+          panshuSources.map(item => h('div', { className: 'qg-source', key: item.name },
+            h('div', { className: 'qg-sourceHead' }, h('strong', null, item.name), h('span', null, item.license)),
             h('p', null, item.use + ' · ' + item.note),
             h('a', { href: item.url, target: '_blank', rel: 'noreferrer' }, item.url),
           )),
